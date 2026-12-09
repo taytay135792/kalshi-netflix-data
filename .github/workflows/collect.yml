@@ -27,7 +27,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install dependencies
-        run: |
+        run: python .github/workflows/fetch_netflix.py
           pip install requests playwright==1.48.0
           python -m playwright install --with-deps chromium
       - name: Collect
