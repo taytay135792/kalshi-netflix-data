@@ -18,6 +18,9 @@ Files written to data/:
   quotes.csv        every paper offer posted (one row per title per run)
   fills.csv         every paper fill
   pnl_by_event.csv  settled results per weekly event
+  book.csv          order-book picture behind every offer: best bid/ask, size
+                    already offered at or below our price, whether we'd be best
+  incentives.csv    any Kalshi liquidity/volume reward programs on these series
   summary.md        human-readable running scorecard
   state.json        last-run bookkeeping (trade cursor per market)
 """
@@ -42,6 +45,10 @@ NOW = datetime.now(timezone.utc)
 
 QUOTE_COLS = ["ts", "series", "event", "ticker", "title", "bid", "ask", "mid", "fair", "offer", "hours_since_open"]
 FILL_COLS = ["trade_ts", "series", "event", "ticker", "title", "offer", "trade_price", "qty", "fee"]
+BOOK_COLS = ["ts", "ticker", "offer", "best_bid", "best_ask", "best_ask_size",
+             "size_ahead_at_or_below_offer", "offer_would_be_best", "ask_size_within_5c_of_offer"]
+INC_COLS = ["seen_ts", "id", "series_ticker", "event_ticker", "market_ticker", "incentive_type",
+            "start_date", "end_date", "reward_dollars", "target_size", "discount_factor_bps"]
 PNL_COLS = ["event", "series", "settled_ts", "winner", "fills", "contracts", "pnl", "pnl_per_contract"]
 
 
@@ -155,6 +162,54 @@ def post_quotes(open_events):
     return quotes
 
 
+def log_book(quotes):
+    """Snapshot the order book behind each offer. Kalshi returns bids only: a Yes
+    ask at price p is a No bid at 1 - p."""
+    rows = []
+    for q in quotes:
+        try:
+            ob = get(f"/markets/{q['ticker']}/orderbook").get("orderbook_fp", {})
+        except Exception as e:
+            print("orderbook", q["ticker"], e)
+            continue
+        yes = [(float(p), float(c)) for p, c in ob.get("yes_dollars") or []]
+        asks = sorted((round(1 - float(p), 2), float(c)) for p, c in ob.get("no_dollars") or [])
+        offer = float(q["offer"])
+        best_bid = max((p for p, _ in yes), default=None)
+        best_ask, best_ask_size = (asks[0] if asks else (None, 0.0))
+        rows.append(dict(ts=q["ts"], ticker=q["ticker"], offer=offer, best_bid=best_bid,
+                         best_ask=best_ask, best_ask_size=best_ask_size,
+                         size_ahead_at_or_below_offer=sum(c for p, c in asks if p <= offer + 1e-9),
+                         offer_would_be_best=best_ask is None or offer < best_ask - 1e-9,
+                         ask_size_within_5c_of_offer=sum(c for p, c in asks if p <= offer + 0.05 + 1e-9)))
+    append_csv("book.csv", BOOK_COLS, rows)
+    return rows
+
+
+def log_incentives():
+    seen = {r["id"] for r in read_csv("incentives.csv", INC_COLS)}
+    new, active = [], []
+    for s in SERIES + ["KXNETFLIXRANKSHOW", "KXNETFLIXRANKMOVIE"]:
+        try:
+            progs = get("/incentive_programs", {"series_ticker": s, "status": "all", "limit": 10000}) \
+                .get("incentive_programs", [])
+        except Exception as e:
+            print("incentives", s, e)
+            continue
+        for p in progs:
+            row = dict(seen_ts=NOW.isoformat(), id=p["id"], series_ticker=p.get("series_ticker"),
+                       event_ticker=p.get("event_ticker"), market_ticker=p.get("market_ticker"),
+                       incentive_type=p.get("incentive_type"), start_date=p.get("start_date"),
+                       end_date=p.get("end_date"), reward_dollars=(p.get("period_reward") or 0) / 10000,
+                       target_size=p.get("target_size_fp"), discount_factor_bps=p.get("discount_factor_bps"))
+            if p["id"] not in seen:
+                new.append(row)
+            if ts(p["start_date"]) <= NOW <= ts(p["end_date"]):
+                active.append(row)
+    append_csv("incentives.csv", INC_COLS, new)
+    return active
+
+
 def check_fills(state):
     """Match real trades since last check against the offer that was live at the time."""
     quotes = read_csv("quotes.csv", QUOTE_COLS)
@@ -229,7 +284,7 @@ def score_settled(settled_events):
     append_csv("pnl_by_event.csv", PNL_COLS, rows)
 
 
-def write_summary(quotes):
+def write_summary(quotes, book=(), active_inc=()):
     pnl = read_csv("pnl_by_event.csv", PNL_COLS)
     fills = read_csv("fills.csv", FILL_COLS)
     settled = {r["event"] for r in pnl}
@@ -268,11 +323,23 @@ def write_summary(quotes):
             lines.append(f"| {ev} | {title} | {q:.0f} | {notional/q:.2f} |")
     else:
         lines.append("None.")
+    lines += ["", "## Kalshi reward programs active now on Netflix markets", ""]
+    if active_inc:
+        lines += ["| market | type | ends | reward | target size |", "|---|---|---|---|---|"]
+        for a in active_inc:
+            lines.append(f"| {a['market_ticker']} | {a['incentive_type']} | {a['end_date']} | ${a['reward_dollars']:.0f} | {a['target_size']} |")
+    else:
+        lines.append("None.")
     lines += ["", "## Offers posted this run", ""]
     if quotes:
-        lines += ["| title | market bid/ask | fair | our offer | hours since open |", "|---|---|---|---|---|"]
+        bk = {b["ticker"]: b for b in book}
+        lines += ["| title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |",
+                  "|---|---|---|---|---|---|---|"]
         for q in sorted(quotes, key=lambda q: -q["mid"]):
-            lines.append(f"| {q['title']} | {q['bid']:.2f} / {q['ask']:.2f} | {q['fair']:.2f} | {q['offer']:.2f} | {q['hours_since_open']} |")
+            b = bk.get(q["ticker"], {})
+            best = "yes" if b.get("offer_would_be_best") else ("no" if b else "?")
+            ahead = f"{b['size_ahead_at_or_below_offer']:.0f}" if b else "?"
+            lines.append(f"| {q['title']} | {q['bid']:.2f} / {q['ask']:.2f} | {q['fair']:.2f} | {q['offer']:.2f} | {best} | {ahead} | {q['hours_since_open']} |")
     else:
         lines.append("None - outside the first-48h window.")
     (DATA / "summary.md").write_text("\n".join(lines) + "\n")
@@ -284,10 +351,12 @@ def main():
     state.setdefault("last_trade_ts", {})
     open_events = events_by_series("open")
     quotes = post_quotes(open_events)
+    book = log_book(quotes)
+    active_inc = log_incentives()
     new_fills = check_fills(state)
     settled = events_by_series("settled")
     score_settled(settled)
-    write_summary(quotes)
+    write_summary(quotes, book, active_inc)
     state["last_run"] = NOW.isoformat()
     state_file.write_text(json.dumps(state, indent=1, sort_keys=True))
     print(f"{len(quotes)} offers posted, {len(new_fills)} new fills, "
