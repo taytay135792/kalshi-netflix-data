@@ -1,10 +1,12 @@
 name: Paper trade Netflix #2 markets
 
-# Every 30 minutes: post paper offers (first 48h of each week), check real
-# Kalshi trades for paper fills, score settled weeks. Read-only, never trades.
+# GitHub runs frequent schedules late or skips them (30-min crons were landing
+# every ~2 hours). Instead, each run stays up for ~5h40m and repeats the work
+# every 10 minutes. A new run is scheduled every 3 hours; the concurrency group
+# queues it behind the current one, so coverage is continuous.
 on:
   schedule:
-    - cron: "11,41 * * * *"
+    - cron: "17 */3 * * *"
   push:
     branches: [main]
     paths: ["**/paper_netflix.py", ".github/workflows/paper.yml"]
@@ -14,29 +16,34 @@ permissions:
   contents: write
 
 concurrency:
-  group: netflix-data
+  group: netflix-paper
   cancel-in-progress: false
 
 jobs:
   paper:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Paper trade
-        run: python "$(find . -name paper_netflix.py -not -path "./.git/*" | head -1)"
-      - name: Commit results
-        if: always()
+      - name: Paper trade every 10 minutes
         run: |
           git config user.name "netflix-bot"
           git config user.email "netflix-bot@users.noreply.github.com"
-          git add data
-          git diff --cached --quiet && exit 0
-          git commit -m "Netflix paper trading $(date -u +%Y-%m-%dT%H:%MZ)"
-          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
-          exit 1
-
+          SCRIPT="$(find . -name paper_netflix.py -not -path './.git/*' | head -1)"
+          END=$((SECONDS + 340*60))
+          while [ $SECONDS -lt $END ]; do
+            START=$SECONDS
+            git pull --rebase --quiet || true
+            python "$SCRIPT" || echo "run failed, retrying next cycle"
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -q -m "Netflix paper trading $(date -u +%Y-%m-%dT%H:%MZ)"
+              for i in 1 2 3; do git pull --rebase --quiet && git push --quiet && break; sleep 5; done
+            fi
+            WAIT=$((600 - (SECONDS - START)))
+            [ $WAIT -gt 0 ] && [ $((SECONDS + WAIT)) -lt $END ] && sleep $WAIT || true
+          done
