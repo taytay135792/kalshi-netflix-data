@@ -37,7 +37,7 @@ API = "https://api.elections.kalshi.com/trade-api/v2"
 SERIES = ["KXNETFLIXRANKSHOWRUNNERUP", "KXNETFLIXRANKMOVIERUNNERUP"]
 SHRINK, MARGIN, WINDOW_H = 0.65, 0.10, 48
 CLIP, POS_CAP, MAKER_RATE = 5, 25, 0.0175
-QUOTE_MAX_AGE_MIN = 75          # a posted offer stays live until the next run (or this long)
+QUOTE_MAX_AGE_MIN = 30          # offers are reposted every 10 min; older than this means the bot was down
 
 DATA = pathlib.Path("data")
 DATA.mkdir(exist_ok=True)
