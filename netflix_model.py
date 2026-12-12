@@ -214,7 +214,7 @@ def scorecard(settled_events):
     lines = ["# Netflix model - forward scorecard", "", f"_Updated {NOW:%Y-%m-%d %H:%M} UTC. Shadow pricing only._", "",
              f"Settled events scored: {len(S)}. Mean log loss (lower is better): model {S.ll_model.mean():.3f}"
              + (f", market at ~24h {S.ll_market.dropna().mean():.3f}" if S.ll_market.notna().any() else ""), "",
-             "Backtest (test weeks, 24h): #1 model 1.38 vs market 1.46; #2 model 1.84 vs market 2.24.", "",
+             "Backtest (test weeks, at open vs market at 24h): #1 model 1.40 vs market 1.46; #2 model 1.93 vs market 2.24.", "",
              "| event | winner | model P(winner) | market P(winner) ~24h |", "|---|---|---|---|"]
     for r in S.itertuples():
         lines.append(f"| {r.event} | {r.winner} | {r.model_p:.2f} | {'' if r.market_p_24h is None else f'{r.market_p_24h:.2f}'} |")
