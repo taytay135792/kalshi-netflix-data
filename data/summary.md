@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-12 06:19 UTC. Paper only: nothing is traded._
+_Updated 2026-12-12 06:29 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 48h of each week only; up to 5 contracts per trade, 25 per title.
 
