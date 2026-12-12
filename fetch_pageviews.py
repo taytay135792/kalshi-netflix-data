@@ -39,7 +39,7 @@ def get(url, params=None):
 
 
 def kalshi_titles():
-    out = {}
+    out, years = {}, {}
     for s in SERIES:
         kind = "TV" if "SHOW" in s else "Films"
         for ep, extra in (("/markets", {}), ("/historical/markets", {})):
@@ -50,49 +50,74 @@ def kalshi_titles():
                 d = get(KALSHI + ep, p) or {}
                 for m in d.get("markets", []):
                     t = (m.get("yes_sub_title") or "").strip()
-                    if t: out.setdefault(t, kind)
+                    if t:
+                        out.setdefault(t, kind)
+                        y = int(str(m.get("open_time") or m.get("created_time") or "2026")[:4])
+                        years[t] = min(years.get(t, y), y)
                 cur = d.get("cursor")
                 if not cur or not d.get("markets"): break
-    return out
+    return out, years
 
 
 def base_name(t):
     return re.sub(r"[:\s]*(Season|Part|Volume|Limited Series|Book|Chapter|Collection)\b.*$", "", t, flags=re.I).strip(" :-") or t
 
 
-def resolve(title, kind):
+def exists(titles):
+    """Which of these article titles exist (following redirects) and are not disambiguation pages."""
+    ok = {}
+    for i in range(0, len(titles), 50):
+        chunk = titles[i:i + 50]
+        d = get(WIKI, {"action": "query", "titles": "|".join(chunk), "redirects": 1, "prop": "pageprops",
+                       "ppprop": "disambiguation", "format": "json"}) or {}
+        q = d.get("query", {})
+        red = {r["from"]: r["to"] for r in q.get("redirects", []) + q.get("normalized", [])}
+        good = {p["title"] for p in q.get("pages", {}).values()
+                if "missing" not in p and "invalid" not in p and "disambiguation" not in p.get("pageprops", {})}
+        for t in chunk:
+            tt = red.get(red.get(t, t), red.get(t, t))
+            if tt in good: ok[t] = tt
+    return ok
+
+
+def guesses(title, kind, year):
+    base = base_name(title)
+    ys = [year, year - 1, year + 1, year - 2] if year else []
+    if kind == "TV":
+        g = [f"{base} (TV series)"] + [f"{base} ({y} TV series)" for y in ys] + [f"{base} (miniseries)", f"{base} (American TV series)",
+             f"{base} (docuseries)", f"{base} (South Korean TV series)", base]
+    else:
+        g = [f"{base} (film)"] + [f"{base} ({y} film)" for y in ys] + [f"{base} (American film)", base]
+    return g
+
+
+def resolve(title, kind, year=None):
+    g = guesses(title, kind, year)
+    ok = exists(g)
+    for t in g:
+        if t in ok: return ok[t], g[:3], "exact"
     base = base_name(title)
     hint = "television series" if kind == "TV" else "film"
     d = get(WIKI, {"action": "query", "list": "search", "srsearch": f"{base} {hint} Netflix", "srlimit": 5, "format": "json"}) or {}
     cands = [h["title"] for h in d.get("query", {}).get("search", [])]
     nb = re.sub(r"[^a-z0-9]", "", base.lower())
-    def score(c):
-        cc = re.sub(r"\(.*?\)", "", c).lower(); cn = re.sub(r"[^a-z0-9]", "", cc)
-        s = 0
-        if cn == nb: s += 10
-        elif nb and (nb in cn or cn in nb): s += 5
-        if kind == "TV" and re.search(r"\((\d{4} )?(tv|television|miniseries|series)", c, re.I): s += 3
-        if kind == "Films" and re.search(r"\((\d{4} )?film\)", c, re.I): s += 3
-        if c.lower().startswith(("list of", "season")): s -= 5
-        return s
-    ranked = sorted(cands, key=lambda c: -score(c))
-    best = ranked[0] if ranked and score(ranked[0]) >= 5 else ""
-    return best, ranked[:3]
+    strict = [c for c in cands if re.sub(r"[^a-z0-9]", "", re.sub(r"\(.*?\)", "", c).lower()) == nb]
+    return (strict[0] if strict else ""), cands[:3], "search"
 
 
 def main():
-    titles = kalshi_titles(); log(f"kalshi titles: {len(titles)}")
+    titles, years = kalshi_titles(); log(f"kalshi titles: {len(titles)}")
     mp = {r["title"]: r for r in csv.DictReader(open(W / "article_map.csv"))} if (W / "article_map.csv").exists() else {}
     ov = {r["title"]: r["article"] for r in csv.DictReader(open(W / "overrides.csv"))} if (W / "overrides.csv").exists() else {}
     for t, kind in titles.items():
-        if t in mp and mp[t].get("article") and t not in ov: continue
+        if t in mp and mp[t].get("method") in ("exact", "search2") and t not in ov: continue
         if t in ov:
-            mp[t] = dict(title=t, kind=kind, article=ov[t], source="override", candidates="")
+            mp[t] = dict(title=t, kind=kind, article=ov[t], source="override", method="override", candidates="")
             continue
-        art, cands = resolve(t, kind); time.sleep(0.1)
-        mp[t] = dict(title=t, kind=kind, article=art, source="search", candidates=" | ".join(cands))
+        art, cands, how = resolve(t, kind, years.get(t)); time.sleep(0.05)
+        mp[t] = dict(title=t, kind=kind, article=art, source="auto", method=how if how == "exact" else "search2", candidates=" | ".join(cands))
     with open(W / "article_map.csv", "w", newline="") as f:
-        w = csv.DictWriter(f, ["title", "kind", "article", "source", "candidates"]); w.writeheader(); w.writerows(sorted(mp.values(), key=lambda r: r["title"]))
+        w = csv.DictWriter(f, ["title", "kind", "article", "source", "method", "candidates"], extrasaction="ignore"); w.writeheader(); w.writerows(sorted(mp.values(), key=lambda r: r["title"]))
     log(f"mapped {sum(1 for r in mp.values() if r['article'])} of {len(mp)} titles")
     # page views: refetch the last 10 days for everyone (Wikimedia fills in late), full history for new articles
     have = {}
@@ -112,13 +137,13 @@ def main():
         w = csv.DictWriter(f, ["article", "date", "views"]); w.writeheader(); w.writerows(sorted(keep.values(), key=lambda r: (r["article"], r["date"])))
     log(f"pageviews: {n} articles, {len(keep)} rows")
     (W / "log.txt").write_text("\n".join(LOG) + "\n")
-    (W / "downloaded.txt").write_text(NOW.strftime("%Y-%m-%d"))
+    (W / "downloaded_v2.txt").write_text(NOW.strftime("%Y-%m-%d"))
 
 
 def maybe_launch():
     """Called from paper_netflix.py: start main() in the background at most once a day."""
     import subprocess, sys
-    stamp, lock = W / "downloaded.txt", pathlib.Path("/tmp/nf_wiki.lock")
+    stamp, lock = W / "downloaded_v2.txt", pathlib.Path("/tmp/nf_wiki.lock")
     if stamp.exists() and stamp.read_text().strip() == NOW.strftime("%Y-%m-%d"): return
     if lock.exists() and time.time() - lock.stat().st_mtime < 3 * 3600: return
     lock.write_text(NOW.isoformat())
