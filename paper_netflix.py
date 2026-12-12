@@ -359,6 +359,18 @@ def main():
     write_summary(quotes, book, active_inc)
     state["last_run"] = NOW.isoformat()
     state_file.write_text(json.dumps(state, indent=1, sort_keys=True))
+    try:   # shadow model: prices each new week once at open, scores itself after settlement (never trades)
+        import netflix_model
+        all_open, all_settled = dict(open_events), dict(settled)
+        for s in ["KXNETFLIXRANKSHOW", "KXNETFLIXRANKMOVIE"]:
+            for st, dst in (("open", all_open), ("settled", all_settled)):
+                for m in paginate("/markets", "markets", {"series_ticker": s, "status": st}):
+                    dst.setdefault(m["event_ticker"], []).append(dict(m, series=s))
+        n_model = netflix_model.run(all_open, price)
+        netflix_model.scorecard(all_settled)
+        if n_model: print(f"model priced {n_model} titles")
+    except Exception as e:
+        print("model failed:", e)
     try:
         import fetch_pageviews; fetch_pageviews.maybe_launch()   # daily Wikipedia page views (research input)
     except Exception as e:
