@@ -359,6 +359,10 @@ def main():
     write_summary(quotes, book, active_inc)
     state["last_run"] = NOW.isoformat()
     state_file.write_text(json.dumps(state, indent=1, sort_keys=True))
+    try:
+        import fetch_pageviews; fetch_pageviews.maybe_launch()   # daily Wikipedia page views (research input)
+    except Exception as e:
+        print("pageviews launch failed:", e)
     print(f"{len(quotes)} offers posted, {len(new_fills)} new fills, "
           f"{len(open_events)} open events")
 
