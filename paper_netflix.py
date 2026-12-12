@@ -35,7 +35,7 @@ import requests
 
 API = "https://api.elections.kalshi.com/trade-api/v2"
 SERIES = ["KXNETFLIXRANKSHOWRUNNERUP", "KXNETFLIXRANKMOVIERUNNERUP"]
-SHRINK, MARGIN, WINDOW_H = 0.65, 0.10, 48
+SHRINK, MARGIN, WINDOW_H = 0.65, 0.10, 24   # was 48; Dec 12 re-test: offers made money in hours 0-24 in both halves, lost in 24-48h in the test half
 CLIP, POS_CAP, MAKER_RATE = 5, 25, 0.0175
 QUOTE_MAX_AGE_MIN = 30          # offers are reposted every 10 min; older than this means the bot was down
 
@@ -305,7 +305,7 @@ def write_summary(quotes, book=(), active_inc=()):
         + (f" ({tot/ctr*100:.1f}c per contract)**" if ctr else "**"),
         f"Profitable events: {sum(float(r['pnl']) > 0 for r in pnl)} of {len(pnl)}",
         "",
-        "Backtest expectation (test half): about +5c per contract, ~65% of weeks profitable.",
+        "Backtest expectation: Dec 12 re-test of offers in the first 24h made ~+15c/contract in the test half, ~73% of weeks profitable (small and concentrated; first 48h was ~-2c in the test half).",
         "",
         "| event | winner | fills | contracts | P&L |",
         "|---|---|---|---|---|",
@@ -341,7 +341,7 @@ def write_summary(quotes, book=(), active_inc=()):
             ahead = f"{b['size_ahead_at_or_below_offer']:.0f}" if b else "?"
             lines.append(f"| {q['title']} | {q['bid']:.2f} / {q['ask']:.2f} | {q['fair']:.2f} | {q['offer']:.2f} | {best} | {ahead} | {q['hours_since_open']} |")
     else:
-        lines.append("None - outside the first-48h window.")
+        lines.append(f"None - outside the first-{WINDOW_H}h window.")
     (DATA / "summary.md").write_text("\n".join(lines) + "\n")
 
 
