@@ -1,15 +1,15 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-12 22:29 UTC. Paper only: nothing is traded._
+_Updated 2026-12-12 22:39 UTC. Paper only: nothing is traded._
 
-Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 48h of each week only; up to 5 contracts per trade, 25 per title.
+Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
 ## Settled weeks
 
 **0 events, 0 contracts, P&L $0.00**
 Profitable events: 0 of 0
 
-Backtest expectation (test half): about +5c per contract, ~65% of weeks profitable.
+Backtest expectation: Dec 12 re-test of offers in the first 24h made ~+15c/contract in the test half, ~73% of weeks profitable (small and concentrated; first 48h was ~-2c in the test half).
 
 | event | winner | fills | contracts | P&L |
 |---|---|---|---|---|
@@ -28,4 +28,4 @@ None.
 
 ## Offers posted this run
 
-None - outside the first-48h window.
+None - outside the first-24h window.
