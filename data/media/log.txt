@@ -1,2 +1,3 @@
-00:30:26 TMDB: no key - skipped
-00:30:26 YouTube: no key - skipped
+05:32:46 TMDB: 984 of 1171 titles matched
+05:33:16 TMDB: 984 popularity snapshots, 80 trending rows
+05:33:25 YouTube: 2050 uploads listed, 2050 known, 2050 stats rows
