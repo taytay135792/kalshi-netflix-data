@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-13 22:51 UTC. Paper only: nothing is traded._
+_Updated 2026-12-13 23:01 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -29,10 +29,10 @@ None.
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 5 | 0.208 | 0.23 | 0.219 | 0.14 | 0.29 | 0.17/0.22 |  |
+| <60 | 5 | 0.210 | 0.23 | 0.220 | 0.15 | 0.30 | 0.17/0.22 |  |
 | 160+ | 5 | 0.002 | 0.1 | 0.051 | - | 0.13 | 0.09/0.11 |  |
-| 80-99 | 5 | 0.273 | 0.23 | 0.252 | 0.18 | 0.33 | 0.19/0.25 |  |
-| 60-79 | 5 | 0.358 | 0.22 | 0.289 | 0.21 | 0.36 | 0.23/0.29 |  |
+| 80-99 | 5 | 0.273 | 0.23 | 0.251 | 0.18 | 0.33 | 0.19/0.25 |  |
+| 60-79 | 5 | 0.359 | 0.22 | 0.289 | 0.21 | 0.36 | 0.23/0.29 |  |
 | 140-159 | 5 | 0.007 | 0.09 | 0.049 | - | 0.12 | 0.07/0.1 |  |
 | 120-139 | 5 | 0.034 | 0.14 | 0.087 | 0.01 | 0.16 | 0.07/0.12 |  |
-| 100-119 | 5 | 0.117 | 0.15 | 0.134 | 0.06 | 0.21 | 0.11/0.17 |  |
+| 100-119 | 5 | 0.116 | 0.15 | 0.133 | 0.06 | 0.21 | 0.11/0.17 |  |
