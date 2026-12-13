@@ -382,6 +382,10 @@ def main():
         import fetch_media; fetch_media.maybe_launch()           # TMDB + YouTube (only if API keys are set)
     except Exception as e:
         print("media launch failed:", e)
+    try:
+        import fetch_truth; fetch_truth.main()                   # Truth Social post times (research for count markets)
+    except Exception as e:
+        print("truth fetch failed:", e)
     print(f"{len(quotes)} offers posted, {len(new_fills)} new fills, "
           f"{len(open_events)} open events")
 
