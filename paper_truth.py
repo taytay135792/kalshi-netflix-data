@@ -1,8 +1,11 @@
 """Paper market-making on Kalshi's weekly Truth Social post-count markets (KXTRUTHSOCIAL).
 
-Two versions run side by side, identical except for speed:
-  m10 - refreshes every 10 minutes (the GitHub job's normal cycle; matches the backtest)
-  m2  - refreshes every 2 minutes (a background loop on the same runner)
+Three versions run side by side:
+  m10    - refreshes every 10 minutes (the GitHub job's normal cycle; matches the backtest)
+  m2     - refreshes every 2 minutes (a background loop on the same runner)
+  m10_h4 - like m10, but the model's daily average adapts faster (half-life 4 days instead of 14).
+           Added Dec 13 after the frozen model lagged November's drop in posting; chosen after
+           seeing the backtest, so it is a hypothesis being tested on new weeks.
 
 Rules (backtest Dec 13, 2026: 43 weeks, +4.9c/contract, both halves positive):
   * fair = 0.5 x model + 0.5 x last Kalshi trade (model alone if no trade in the last 3h)
@@ -179,7 +182,7 @@ def count_check(times, state):
 
 
 # ------------------------------------------------------------------ one refresh
-def refresh(mode, R, d):
+def refresh(mode, R, d, params=None, label=None):
     ensure_deps()
     import numpy as np
     import pandas as pd
@@ -193,7 +196,7 @@ def refresh(mode, R, d):
     NOW = now_utc()
     now_et = pd.Timestamp(NOW).tz_convert("America/New_York")
     times = TM.load_times(POST_FILES)
-    model = TM.Model(times, **TM.PARAMS)
+    model = TM.Model(times, **(params or TM.PARAMS))
 
     # markets: open weekly events, plus any event we still hold positions in
     open_ms = list(paginate("/markets", "markets", {"series_ticker": WEEKLY, "status": "open"}))
@@ -342,7 +345,7 @@ def refresh(mode, R, d):
                            count_problem=count_problem, count_detail=state["count_check"].get("detail", ""),
                            posts_last_30min=burst)
     sf.write_text(json.dumps(state, indent=1, sort_keys=True))
-    write_summary(mode, d, state, quotes, by_ev, times)
+    write_summary(label or f"{mode}-minute version", d, state, quotes, by_ev, times)
     return len(quotes), len(new_fills)
 
 
@@ -365,14 +368,14 @@ def feed_delays():
     return out
 
 
-def write_summary(mode, d, state, quotes, by_ev, times):
+def write_summary(label, d, state, quotes, by_ev, times):
     pnl = read_csv(d / "pnl_by_event.csv")
     tot = sum(float(r["pnl"]) for r in pnl)
     ct = sum(float(r["contracts"]) for r in pnl)
     held = sum(float(r["held_at_settlement"]) for r in pnl)
     h = state["health"]
     dl = feed_delays()
-    L = [f"# Truth Social weekly paper market-making - {mode}-minute version", "",
+    L = [f"# Truth Social weekly paper market-making - {label}", "",
          f"_Updated {now_utc():%Y-%m-%d %H:%M} UTC. Paper only: nothing is traded._", "",
          "Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; "
          "no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.", "",
@@ -421,6 +424,13 @@ def write_summary(mode, d, state, quotes, by_ev, times):
 def main_10():
     nq, nf = refresh("10", 10, OUT / "m10")
     print(f"truth paper m10: {nq} quotes, {nf} new fills")
+    try:
+        import truth_model as TM
+        nq, nf = refresh("10", 10, OUT / "m10_h4", params=dict(TM.PARAMS, H=4.0),
+                         label="10-minute version, faster-adapting model (half-life 4 days)")
+        print(f"truth paper m10_h4: {nq} quotes, {nf} new fills")
+    except Exception as e:
+        print("truth paper m10_h4 failed:", e)
 
 
 def fast_loop():
