@@ -1,37 +1,196 @@
 """Research input for the Truth Social post-count markets (KXTRUTHSOCIAL / KXTRUTHSOCIALD).
 
-Every run, downloads CNN's public archive of Donald Trump's Truth Social posts
-(updated about every five minutes) and keeps a light table of post times in
-data/truth/posts.csv: id, created_at, first_seen (when this collector first saw it),
-text length, media count and a repost guess. No post text is stored.
-Read-only research; never trades.
+Main source: the public RSS feed of the Trump's Truth archive (trumpstruth.org, a project of
+Defending Democracy Together; robots.txt allows all). Polled two ways so their delays can be compared:
+  * every 10 minutes, from the Netflix job's normal cycle (main())
+  * every 2 minutes, by a background poller the job starts once per run (maybe_launch_fast())
+For each post we keep only times and flags, never the text:
+  data/truth/tt_posts.csv  id, created_at (from the post id), pub_date, post_type, removed,
+                           first_seen_10, first_seen_2, removed_seen
+  data/truth/tt_polls.csv  one row per poll: time, mode, HTTP status, items, newest post, seconds taken
+CNN's archive (stalled since Dec 10) is still checked every 10 minutes into data/truth/posts.csv
+so we notice if it resumes. Read-only research; never trades.
 """
 import csv
+import fcntl
+import os
 import pathlib
 import re
+import shutil
+import subprocess
+import sys
+import time
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 
 import requests
 
-URL = "https://ix.cnn.io/data/truth-social/truth_archive.json"
 D = pathlib.Path("data/truth")
+FEED = "https://www.trumpstruth.org/feed"
+UA = {"User-Agent": "kalshi-research-bot (read-only; github.com/taytay135792/kalshi-netflix-data)"}
+# Polls write to a working copy in /tmp; the 10-minute cycle copies it into data/truth.
+# That way the files git commits only change while the job's own Python step runs.
+S = pathlib.Path("/tmp/truth_state")
+TT = S / "tt_posts.csv"
+POLLS = S / "tt_polls.csv"
+TT_FIELDS = ["id", "created_at", "pub_date", "post_type", "removed",
+             "first_seen_10", "first_seen_2", "removed_seen"]
+POLL_FIELDS = ["ts", "mode", "status", "items", "newest_created", "secs"]
+LOCK = pathlib.Path("/tmp/truth_poll.lock")
+FAST_LOCK = pathlib.Path("/tmp/truth_fast.pid")
+FAST_MIN = 2
+FAST_HOURS = 5.6                    # a bit less than one job run (340 min)
+
+CNN = "https://ix.cnn.io/data/truth-social/truth_archive.json"
 POSTS = D / "posts.csv"
 FIELDS = ["id", "created_at", "first_seen", "text_len", "media", "repost_guess", "url"]
 SINCE = "2025-06-01"
 
 
-def main():
+def now_s():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def id_time(pid):
+    """Truth Social ids are Mastodon-style: milliseconds since 1970 in the bits above 16."""
+    try:
+        ms = int(pid) >> 16
+        return datetime.fromtimestamp(ms / 1000, timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.%f")[:-3] + "Z"
+    except Exception:
+        return ""
+
+
+def write_atomic(path, fields, rows):
+    tmp = path.with_suffix(".tmp")
+    with tmp.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        w.writeheader()
+        w.writerows(rows)
+    os.replace(tmp, path)
+
+
+def append(path, fields, row):
+    new = not path.exists()
+    with path.open("a", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields)
+        if new:
+            w.writeheader()
+        w.writerow(row)
+
+
+def parse_feed(text):
+    root = ET.fromstring(text)
+    out = []
+    for it in root.iter("item"):
+        vals = {}
+        for ch in it:
+            tag = ch.tag.split("}")[-1]
+            if tag not in vals:
+                vals[tag] = (ch.text or "").strip()
+        pid = vals.get("originalId") or ""
+        if not pid:
+            m = re.search(r"(\d{15,})", vals.get("originalUrl", "") + " " + vals.get("guid", "") + " " + vals.get("link", ""))
+            pid = m.group(1) if m else (vals.get("guid") or vals.get("link") or "")
+        try:
+            pub = parsedate_to_datetime(vals.get("pubDate", "")).astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        except Exception:
+            pub = ""
+        out.append(dict(id=pid, pub_date=pub, post_type=vals.get("postType", ""),
+                        removed=vals.get("removed", "").lower() in ("true", "1", "yes")))
+    return out
+
+
+def init_state():
+    S.mkdir(parents=True, exist_ok=True)
+    for name in ("tt_posts.csv", "tt_polls.csv"):
+        if not (S / name).exists() and (D / name).exists():
+            shutil.copy(D / name, S / name)
+
+
+def publish():
     D.mkdir(parents=True, exist_ok=True)
-    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    with open(LOCK, "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        for name in ("tt_posts.csv", "tt_polls.csv"):
+            if (S / name).exists():
+                shutil.copy(S / name, D / name)
+
+
+def poll(mode, limit):
+    t0 = time.time()
+    status, items = "", []
+    try:
+        r = requests.get(FEED, params={"limit": limit}, headers=UA, timeout=60)
+        status = r.status_code
+        if r.ok:
+            items = parse_feed(r.text)
+    except Exception as e:
+        status = f"error: {type(e).__name__}"
+    ts = now_s()
+    with open(LOCK, "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        init_state()
+        rows = {}
+        if TT.exists():
+            with TT.open() as f:
+                rows = {r["id"]: r for r in csv.DictReader(f)}
+        first_ever = not rows
+        col = "first_seen_2" if mode == "2min" else "first_seen_10"
+        for it in items:
+            r = rows.get(it["id"])
+            if r is None:
+                r = dict(id=it["id"], created_at=id_time(it["id"]) or it["pub_date"], pub_date=it["pub_date"],
+                         post_type=it["post_type"], removed="0", first_seen_10="", first_seen_2="", removed_seen="")
+                rows[it["id"]] = r
+            if not r.get(col):
+                other = r.get("first_seen_10" if col == "first_seen_2" else "first_seen_2")
+                r[col] = "backfill" if (first_ever or other == "backfill") else ts
+            if it["removed"] and r.get("removed") != "1":
+                r["removed"], r["removed_seen"] = "1", ts
+        write_atomic(TT, TT_FIELDS, sorted(rows.values(), key=lambda x: x["created_at"]))
+        newest = max((id_time(i["id"]) or i["pub_date"] for i in items), default="")
+        append(POLLS, POLL_FIELDS, dict(ts=ts, mode=mode, status=status, items=len(items),
+                                         newest_created=newest, secs=round(time.time() - t0, 1)))
+    return status, len(items)
+
+
+def fast_loop():
+    end = time.time() + FAST_HOURS * 3600
+    while time.time() < end:
+        start = time.time()
+        try:
+            poll("2min", 50)
+        except Exception as e:
+            print("fast poll failed:", e, flush=True)
+        time.sleep(max(5, FAST_MIN * 60 - (time.time() - start)))
+
+
+def maybe_launch_fast():
+    """Start the 2-minute poller once per job run (the runner is fresh each run)."""
+    if FAST_LOCK.exists():
+        try:
+            os.kill(int(FAST_LOCK.read_text()), 0)
+            return                                    # still running
+        except Exception:
+            pass
+    p = subprocess.Popen([sys.executable, "-c", "import fetch_truth; fetch_truth.fast_loop()"],
+                         stdout=open("/tmp/truth_fast.log", "a"), stderr=subprocess.STDOUT,
+                         start_new_session=True)
+    FAST_LOCK.write_text(str(p.pid))
+
+
+def cnn():
     rows = {}
     if POSTS.exists():
         with POSTS.open() as f:
             for r in csv.DictReader(f):
                 rows[r["id"]] = r
-    r = requests.get(URL, timeout=90)
+    had = bool(rows)
+    r = requests.get(CNN, timeout=90)
     r.raise_for_status()
     data = r.json()
-    new = 0
+    ts, new = now_s(), 0
     for p in data:
         ca = p.get("created_at") or ""
         if ca < SINCE:
@@ -39,25 +198,30 @@ def main():
         pid = str(p.get("id"))
         text = re.sub(r"<[^>]+>", "", p.get("content") or "").strip()
         media = p.get("media") or []
-        row = {
-            "id": pid,
-            "created_at": ca,
-            "first_seen": rows.get(pid, {}).get("first_seen") or (now if rows else "backfill"),
-            "text_len": len(text),
-            "media": len(media) if isinstance(media, list) else 1,
-            "repost_guess": int(text.startswith("RT ") or text.startswith("RT:")),
-            "url": p.get("url") or "",
-        }
         if pid not in rows:
             new += 1
-        rows[pid] = row
-    out = sorted(rows.values(), key=lambda x: x["created_at"])
-    with POSTS.open("w", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=FIELDS)
-        w.writeheader()
-        w.writerows(out)
-    (D / "log.txt").write_text(f"{now} archive={len(data)} kept={len(out)} new={new}\n")
-    print(f"truth: {len(out)} posts kept, {new} new")
+        rows[pid] = {"id": pid, "created_at": ca,
+                     "first_seen": rows.get(pid, {}).get("first_seen") or (ts if had else "backfill"),
+                     "text_len": len(text), "media": len(media) if isinstance(media, list) else 1,
+                     "repost_guess": int(text.startswith("RT ") or text.startswith("RT:")),
+                     "url": p.get("url") or ""}
+    write_atomic(POSTS, FIELDS, sorted(rows.values(), key=lambda x: x["created_at"]))
+    (D / "log.txt").write_text(f"{ts} cnn archive={len(data)} kept={len(rows)} new={new}\n")
+
+
+def main():
+    D.mkdir(parents=True, exist_ok=True)
+    st, n = poll("10min", 100)
+    publish()
+    print(f"trumpstruth feed: status {st}, {n} items")
+    try:
+        maybe_launch_fast()
+    except Exception as e:
+        print("fast poller launch failed:", e)
+    try:
+        cnn()
+    except Exception as e:
+        print("cnn archive failed:", e)
 
 
 if __name__ == "__main__":
