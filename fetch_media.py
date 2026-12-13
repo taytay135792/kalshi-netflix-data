@@ -162,13 +162,18 @@ def main():
         try: f()
         except Exception as e: log(f"{f.__name__} failed: {e}")
     (M / "log.txt").write_text("\n".join(LOG) + "\n")
-    (M / "downloaded.txt").write_text(TODAY)
+    (M / "downloaded.txt").write_text(stamp_text())
+
+
+def stamp_text():
+    """Today's date plus which keys this job can see - so adding a key triggers a fresh run the same day."""
+    return f"{TODAY} tmdb={int(bool(os.environ.get('TMDB_API_KEY') or os.environ.get('TMDB_READ_TOKEN')))} yt={int(bool(os.environ.get('YOUTUBE_API_KEY')))}"
 
 
 def maybe_launch():
     import subprocess, sys
     stamp, lock = M / "downloaded.txt", pathlib.Path("/tmp/nf_media.lock")
-    if stamp.exists() and stamp.read_text().strip() == TODAY: return
+    if stamp.exists() and stamp.read_text().strip() == stamp_text(): return
     if lock.exists() and time.time() - lock.stat().st_mtime < 3 * 3600: return
     lock.write_text(NOW.isoformat())
     subprocess.Popen([sys.executable, "-c", "import fetch_media,pathlib\ntry: fetch_media.main()\nfinally: pathlib.Path('/tmp/nf_media.lock').unlink(missing_ok=True)"],
