@@ -219,3 +219,25 @@ def scorecard(settled_events):
     for r in S.itertuples():
         lines.append(f"| {r.event} | {r.winner} | {r.model_p:.2f} | {'' if r.market_p_24h is None else f'{r.market_p_24h:.2f}'} |")
     (M / "scorecard.md").write_text("\n".join(lines) + "\n")
+
+
+# ----------------------------------------------------------------- #2 fair value using the live #1 market (paper strategy B)
+LIVE = re.compile(r"\bvs\.?\b|^raw\b|wwe|smackdown|fight|awards|live\b|\bbout\b", re.I)
+HOL = re.compile(r"christmas|holiday|grinch|santa|xmas|noel|nutcracker|\belf\b|snow|reindeer|hanukkah", re.I)
+
+
+def p2_with_p1(data, params, cat, week, titles, as_of, p1_last):
+    """P(#2) per title from the chart+views+wiki model plus title flags and the #1 market's last prices
+    (p1_last: {title: last traded Yes price in the #1 market}, normalised across the event)."""
+    _, X2 = data.features(cat, week, titles, as_of)
+    wk = pd.Timestamp(week)
+    in_season = float(wk.month in (11, 12) or (wk.month == 1 and wk.day <= 10))
+    live = np.array([1.0 if LIVE.search(t) else 0.0 for t in titles])
+    hol = np.array([1.0 if HOL.search(t) else 0.0 for t in titles]) * in_season
+    p = {t: min(max(v, 0.01), 0.99) for t, v in p1_last.items() if v is not None}
+    tot = sum(p.values()) or 1.0
+    lp1 = np.array([math.log(p[t] / tot) if t in p else math.log(0.01) for t in titles])
+    has1 = np.array([1.0 if t in p else 0.0 for t in titles])
+    X = np.column_stack([X2, live, hol, lp1, has1])
+    _, p2 = p12(strengths(np.array(params["m2p1"]), X, cat))
+    return {t: float(p2[i]) for i, t in enumerate(titles)}

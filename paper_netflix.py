@@ -369,8 +369,11 @@ def main():
         n_model = netflix_model.run(all_open, price)
         netflix_model.scorecard(all_settled)
         if n_model: print(f"model priced {n_model} titles")
+        import paper_model                                   # paper strategy B: model-checked offers, first 48h
+        nq, nf = paper_model.run(all_open, all_settled, price, paginate)
+        print(f"strategy B: {nq} offers, {nf} new fills")
     except Exception as e:
-        print("model failed:", e)
+        print("model / strategy B failed:", e)
     try:
         import fetch_pageviews; fetch_pageviews.maybe_launch()   # daily Wikipedia page views (research input)
     except Exception as e:
