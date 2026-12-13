@@ -115,6 +115,10 @@ def publish():
         for name in ("tt_posts.csv", "tt_polls.csv"):
             if (S / name).exists():
                 shutil.copy(S / name, D / name)
+        if (S / "backfill_done").exists() and not BF_DONE.exists():
+            shutil.copy(HIST, D / "tt_history.csv")
+            shutil.copy(S / "backfill_check.md", D / "backfill_check.md")
+            BF_DONE.write_text((S / "backfill_done").read_text())
 
 
 def poll(mode, limit):
@@ -180,6 +184,98 @@ def maybe_launch_fast():
     FAST_LOCK.write_text(str(p.pid))
 
 
+# ---------------------------------------------------------------- one-time history backfill
+HIST_FIELDS = ["id", "created_at", "pub_date", "post_type", "removed"]
+HIST = S / "tt_history.csv"
+BF_DONE = D / "backfill_done.txt"
+BF_PID = pathlib.Path("/tmp/truth_backfill.pid")
+BF_START = "2025-06-01"
+
+
+def backfill():
+    """Pull the feed's history in overlapping 3-day windows (1 request a second), then compare
+    daily counts with CNN's archive where both exist. Writes to /tmp; publish() copies it."""
+    from datetime import date, timedelta
+    S.mkdir(parents=True, exist_ok=True)
+    rows, log = {}, []
+    d, end = date.fromisoformat(BF_START), datetime.now(timezone.utc).date() + timedelta(days=1)
+
+    def fetch(a, b):
+        for attempt in range(4):
+            try:
+                r = requests.get(FEED, params={"start_date": a.isoformat(), "end_date": b.isoformat(), "limit": 500},
+                                 headers=UA, timeout=90)
+                if r.ok:
+                    return parse_feed(r.text)
+                log.append(f"{a} {b} status {r.status_code}")
+            except Exception as e:
+                log.append(f"{a} {b} {type(e).__name__}")
+            time.sleep(5 * (attempt + 1))
+        return None
+
+    while d <= end:
+        a, b = d - timedelta(days=1), d + timedelta(days=2)
+        items = fetch(a, b)
+        if items is not None and len(items) >= 500:          # window too busy: go day by day
+            items = []
+            for k in range(4):
+                more = fetch(a + timedelta(days=k), a + timedelta(days=k + 1)) or []
+                items += more
+                time.sleep(1)
+        for it in items or []:
+            rows[it["id"]] = dict(id=it["id"], created_at=id_time(it["id"]) or it["pub_date"],
+                                  pub_date=it["pub_date"], post_type=it["post_type"],
+                                  removed="1" if it["removed"] else "0")
+        d += timedelta(days=3)
+        time.sleep(1)
+    write_atomic(HIST, HIST_FIELDS, sorted(rows.values(), key=lambda x: x["created_at"]))
+    check = compare_with_cnn(rows)
+    (S / "backfill_check.md").write_text(check + ("\n\nErrors:\n" + "\n".join(log[:50]) if log else "") + "\n")
+    (S / "backfill_done").write_text(now_s())
+
+
+def compare_with_cnn(rows):
+    import collections
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/New_York")
+    day = lambda s: datetime.fromisoformat(s.replace("Z", "+00:00")).astimezone(et).date()
+    tt = collections.Counter(day(r["created_at"]) for r in rows.values() if r["removed"] == "0")
+    cn = collections.Counter()
+    if POSTS.exists():
+        with POSTS.open() as f:
+            for r in csv.DictReader(f):
+                cn[day(r["created_at"])] += 1
+    both = sorted(set(tt) & set(cn))
+    if not both:
+        return f"Backfill: {len(rows)} posts. No overlap with CNN to compare."
+    last_cnn = max(cn)
+    both = [x for x in both if x < last_cnn]
+    diff = [(x, tt[x], cn[x]) for x in both if tt[x] != cn[x]]
+    lines = [f"# Feed history backfill check ({now_s()})", "",
+             f"Trump's Truth feed: {len(rows)} posts since {BF_START} "
+             f"({sum(1 for r in rows.values() if r['removed'] == '1')} marked removed).",
+             f"Days compared with CNN's archive: {len(both)}; identical daily counts: {len(both) - len(diff)}; "
+             f"total posts feed {sum(tt[x] for x in both)} vs CNN {sum(cn[x] for x in both)}.", "",
+             "| ET day | feed | CNN |", "|---|---|---|"]
+    lines += [f"| {x} | {a} | {b} |" for x, a, b in diff[:60]]
+    return "\n".join(lines)
+
+
+def maybe_launch_backfill():
+    if BF_DONE.exists() or (S / "backfill_done").exists():
+        return
+    if BF_PID.exists():
+        try:
+            os.kill(int(BF_PID.read_text()), 0)
+            return
+        except Exception:
+            pass
+    p = subprocess.Popen([sys.executable, "-c", "import fetch_truth; fetch_truth.backfill()"],
+                         stdout=open("/tmp/truth_backfill.log", "a"), stderr=subprocess.STDOUT,
+                         start_new_session=True)
+    BF_PID.write_text(str(p.pid))
+
+
 def cnn():
     rows = {}
     if POSTS.exists():
@@ -219,9 +315,20 @@ def main():
     except Exception as e:
         print("fast poller launch failed:", e)
     try:
+        maybe_launch_backfill()
+    except Exception as e:
+        print("backfill launch failed:", e)
+    try:
         cnn()
     except Exception as e:
         print("cnn archive failed:", e)
+    try:
+        import paper_truth
+        paper_truth.main_10()            # weekly paper trader, 10-minute version
+        paper_truth.maybe_launch_fast()  # 2-minute version, background, once per job run
+        paper_truth.publish_fast()
+    except Exception as e:
+        print("truth paper trader failed:", e)
 
 
 if __name__ == "__main__":
