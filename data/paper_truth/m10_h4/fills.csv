@@ -1,0 +1,2 @@
+trade_ts,quote_ts,event,ticker,range,side,price,trade_price,qty,fee,fair,pos_after
+2026-12-14T17:18:14.658268Z,2026-12-14T17:12:27.626553+00:00,KXTRUTHSOCIAL-26DEC19,KXTRUTHSOCIAL-26DEC19-T60,<60,buy,0.26,0.25,1.11,0.01,0.34759411670216345,1.11
