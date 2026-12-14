@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-14 03:21 UTC. Paper only: nothing is traded._
+_Updated 2026-12-14 03:31 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,12 +16,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.1885 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.1285 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2029 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.1124 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.1883 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.1331 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.1983 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.1077 |
 
-Open weeks marked to fair: $4.27
+Open weeks marked to fair: $4.57
 
 ## Health
 
@@ -36,10 +36,10 @@ Open weeks marked to fair: $4.27
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 5 | 0.035 | 0.19 | 0.112 | 0.04 | - | 0.18/0.19 |  |
-| 160+ | 5 | 0.069 | 0.1 | 0.085 | 0.01 | 0.16 | 0.09/0.1 |  |
-| 80-99 | 5 | 0.239 | 0.23 | 0.235 | 0.16 | 0.31 | 0.21/0.22 |  |
-| 60-79 | 5 | 0.136 | 0.27 | 0.203 | 0.13 | - | 0.26/0.27 |  |
-| 140-159 | 5 | 0.097 | 0.1 | 0.099 | 0.02 | 0.17 | 0.09/0.1 |  |
-| 120-139 | 5 | 0.177 | 0.08 | 0.129 | 0.05 | 0.20 | 0.09/0.1 |  |
-| 100-119 | 5 | 0.247 | 0.13 | 0.189 | 0.11 | 0.26 | 0.13/0.14 |  |
+| <60 | 5 | 0.035 | 0.18 | 0.108 | 0.03 | - | 0.18/0.19 |  |
+| 160+ | 5 | 0.069 | 0.09 | 0.079 | - | 0.15 | 0.09/0.1 |  |
+| 80-99 | 5 | 0.240 | 0.22 | 0.230 | 0.15 | 0.30 | 0.21/0.23 |  |
+| 60-79 | 5 | 0.137 | 0.26 | 0.198 | 0.12 | - | 0.26/0.28 |  |
+| 140-159 | 5 | 0.097 | 0.09 | 0.093 | 0.02 | 0.17 | 0.09/0.1 |  |
+| 120-139 | 5 | 0.176 | 0.09 | 0.133 | 0.06 | 0.21 | 0.08/0.09 |  |
+| 100-119 | 5 | 0.247 | 0.13 | 0.188 | 0.11 | 0.26 | 0.12/0.13 |  |
