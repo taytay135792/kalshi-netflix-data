@@ -18,7 +18,7 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-11: feed 2, Kalshi 2; 2026-12-12: feed 13, Kalshi 13; 2026-12-13: feed 5, Kalshi 5)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 2 posts: median 2.0 min, 90th pct 2.5 min, max 2.6 min
@@ -31,7 +31,7 @@ None.
 |---|---|---|---|---|---|---|---|---|
 | <60 | 6 | 0.403 | 0.25 | 0.327 | 0.24 | 0.40 | 0.24/0.25 |  |
 | 160+ | 6 | 0.000 | 0.07 | 0.035 | - | 0.11 | 0.07/0.08 |  |
-| 80-99 | 6 | 0.172 | 0.25 | 0.211 | 0.14 | 0.29 | 0.23/0.25 |  |
+| 80-99 | 6 | 0.172 | 0.25 | 0.211 | 0.14 | 0.29 | 0.23/0.24 |  |
 | 60-79 | 6 | 0.365 | 0.25 | 0.308 | 0.23 | 0.38 | 0.23/0.25 |  |
 | 140-159 | 6 | 0.002 | - | 0.002 | - | - | 0.06/0.07 | fair outside 3-97% |
 | 120-139 | 6 | 0.009 | - | 0.009 | - | - | 0.08/0.09 | fair outside 3-97% |
