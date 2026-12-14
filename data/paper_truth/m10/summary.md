@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-14 22:52 UTC. Paper only: nothing is traded._
+_Updated 2026-12-14 23:02 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,12 +16,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.1624 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.093 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2503 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.1952 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.157 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0926 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2559 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.1858 |
 
-Open weeks marked to fair: $-0.09
+Open weeks marked to fair: $-0.12
 
 ## Health
 
@@ -36,10 +36,10 @@ Open weeks marked to fair: $-0.09
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.100 | 0.29 | 0.195 | 0.12 | - | 0.27/0.29 |  |
+| <60 | 6 | 0.102 | 0.27 | 0.186 | 0.11 | - | 0.27/0.29 |  |
 | 160+ | 6 | 0.021 | 0.07 | 0.045 | - | 0.12 | 0.07/0.08 |  |
-| 80-99 | 6 | 0.284 | 0.21 | 0.247 | 0.17 | 0.32 | 0.21/0.22 |  |
-| 60-79 | 6 | 0.241 | 0.26 | 0.250 | 0.18 | - | 0.24/0.26 |  |
-| 140-159 | 6 | 0.043 | 0.05 | 0.047 | - | 0.12 | 0.05/0.06 |  |
-| 120-139 | 6 | 0.106 | 0.08 | 0.093 | 0.02 | 0.17 | 0.08/0.09 |  |
-| 100-119 | 6 | 0.205 | 0.12 | 0.162 | 0.09 | 0.24 | 0.11/0.12 |  |
+| 80-99 | 6 | 0.284 | 0.2 | 0.242 | 0.17 | 0.32 | 0.19/0.21 |  |
+| 60-79 | 6 | 0.242 | 0.27 | 0.256 | 0.18 | - | 0.25/0.28 |  |
+| 140-159 | 6 | 0.043 | 0.05 | 0.046 | - | 0.12 | 0.05/0.06 |  |
+| 120-139 | 6 | 0.105 | 0.08 | 0.093 | 0.02 | 0.17 | 0.08/0.09 |  |
+| 100-119 | 6 | 0.204 | 0.11 | 0.157 | 0.08 | 0.23 | 0.11/0.12 |  |
