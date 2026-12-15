@@ -16,17 +16,17 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0756 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0755 |
 | KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.03 |
 | KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2654 |
 | KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1611 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4526 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4527 |
 
 Open weeks marked to fair: $-9.79
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-12: feed 13, Kalshi 13; 2026-12-13: feed 5, Kalshi 5; 2026-12-14: feed 1, Kalshi 1)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 2 posts: median 2.0 min, 90th pct 2.5 min, max 2.6 min
@@ -38,9 +38,9 @@ Open weeks marked to fair: $-9.79
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 6 | 0.325 | 0.58 | 0.453 | 0.38 | - | 0.57/0.58 |  |
-| 160+ | 6 | 0.003 | 0.02 | 0.011 | - | - | 0.02/0.03 | fair outside 3-97% |
+| 160+ | 6 | 0.002 | 0.02 | 0.011 | - | - | 0.02/0.03 | fair outside 3-97% |
 | 80-99 | 6 | 0.212 | 0.11 | 0.161 | 0.09 | 0.24 | 0.11/0.12 |  |
 | 60-79 | 6 | 0.331 | 0.2 | 0.265 | 0.19 | - | 0.2/0.21 |  |
 | 140-159 | 6 | 0.008 | 0.03 | 0.019 | - | - | 0.03/0.04 | fair outside 3-97% |
 | 120-139 | 6 | 0.030 | 0.03 | 0.030 | - | - | 0.03/0.04 | fair outside 3-97% |
-| 100-119 | 6 | 0.091 | 0.06 | 0.076 | - | 0.15 | 0.06/0.07 |  |
+| 100-119 | 6 | 0.091 | 0.06 | 0.075 | - | 0.15 | 0.06/0.07 |  |
