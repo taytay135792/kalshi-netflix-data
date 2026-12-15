@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-15 15:03 UTC. Paper only: nothing is traded._
+_Updated 2026-12-15 15:13 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,13 +16,13 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.1114 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0533 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2805 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.2103 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.3091 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.1061 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0514 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2808 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.2102 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.3247 |
 
-Open weeks marked to fair: $-5.39
+Open weeks marked to fair: $-5.93
 
 ## Health
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $-5.39
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.228 | 0.39 | 0.309 | 0.23 | - | 0.39/0.4 |  |
-| 160+ | 6 | 0.007 | 0.06 | 0.033 | - | 0.11 | 0.05/0.06 |  |
-| 80-99 | 6 | 0.251 | 0.17 | 0.210 | 0.14 | 0.29 | 0.17/0.18 |  |
-| 60-79 | 6 | 0.311 | 0.25 | 0.281 | 0.21 | - | 0.25/0.27 |  |
-| 140-159 | 6 | 0.018 | - | 0.018 | - | - | 0.04/0.05 | fair outside 3-97% |
-| 120-139 | 6 | 0.053 | - | 0.053 | - | 0.13 | 0.05/0.06 |  |
-| 100-119 | 6 | 0.133 | 0.09 | 0.111 | 0.04 | 0.19 | 0.08/0.09 |  |
+| <60 | 6 | 0.229 | 0.42 | 0.325 | 0.25 | - | 0.41/0.46 |  |
+| 160+ | 6 | 0.006 | 0.05 | 0.028 | - | - | 0.05/0.06 | fair outside 3-97% |
+| 80-99 | 6 | 0.250 | 0.17 | 0.210 | 0.14 | 0.29 | 0.13/0.16 |  |
+| 60-79 | 6 | 0.312 | 0.25 | 0.281 | 0.21 | - | 0.25/0.27 |  |
+| 140-159 | 6 | 0.017 | 0.03 | 0.024 | - | - | 0.03/0.04 | fair outside 3-97% |
+| 120-139 | 6 | 0.053 | 0.05 | 0.051 | - | 0.13 | 0.04/0.06 |  |
+| 100-119 | 6 | 0.132 | 0.08 | 0.106 | 0.03 | 0.18 | 0.08/0.09 |  |
