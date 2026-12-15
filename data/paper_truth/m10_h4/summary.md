@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-15 16:53 UTC. Paper only: nothing is traded._
+_Updated 2026-12-15 17:03 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,10 +16,10 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B89 | -15 | 0.0944 |
-| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6242 |
+| KXTRUTHSOCIAL-26DEC19-B89 | -15 | 0.0943 |
+| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6249 |
 
-Open weeks marked to fair: $12.39
+Open weeks marked to fair: $12.40
 
 ## Health
 
@@ -34,10 +34,10 @@ Open weeks marked to fair: $12.39
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.798 | 0.45 | 0.624 | - | 0.70 | 0.44/0.45 |  |
-| 160+ | 6 | 0.000 | 0.05 | 0.025 | - | - | 0.05/0.06 | fair outside 3-97% |
-| 80-99 | 6 | 0.029 | 0.16 | 0.094 | 0.02 | 0.17 | 0.16/0.17 |  |
-| 60-79 | 6 | 0.169 | 0.24 | 0.205 | 0.13 | 0.28 | 0.25/0.26 |  |
+| <60 | 6 | 0.800 | 0.45 | 0.625 | - | 0.70 | 0.46/0.48 |  |
+| 160+ | 6 | 0.000 | 0.04 | 0.020 | - | - | 0.03/0.04 | fair outside 3-97% |
+| 80-99 | 6 | 0.029 | 0.16 | 0.094 | 0.02 | 0.17 | 0.15/0.16 |  |
+| 60-79 | 6 | 0.168 | 0.25 | 0.209 | 0.13 | 0.28 | 0.24/0.25 |  |
 | 140-159 | 6 | 0.000 | 0.03 | 0.015 | - | - | 0.03/0.04 | fair outside 3-97% |
 | 120-139 | 6 | 0.000 | 0.04 | 0.020 | - | - | 0.04/0.05 | fair outside 3-97% |
-| 100-119 | 6 | 0.003 | 0.07 | 0.037 | - | 0.11 | 0.07/0.08 |  |
+| 100-119 | 6 | 0.003 | 0.07 | 0.036 | - | 0.11 | 0.07/0.08 |  |
