@@ -1,4 +1,44 @@
 week	category	weekly_rank	show_title	season_title	weekly_hours_viewed	runtime	weekly_views	cumulative_weeks_in_top_10
+2026-12-13	Films (English)	1	Bad Day	N/A	40400000	1.7167	23500000	1
+2026-12-13	Films (English)	2	Dr. Seuss' The Grinch	N/A	24600000	1.4333	17200000	19
+2026-12-13	Films (English)	3	In a Holidaze	N/A	20500000	1.7833	11500000	2
+2026-12-13	Films (English)	4	Steps	N/A	10100000	1.7833	5700000	4
+2026-12-13	Films (English)	5	Nobody	N/A	8500000	1.5333	5500000	2
+2026-12-13	Films (English)	6	Gifted	N/A	8500000	1.7	5000000	3
+2026-12-13	Films (English)	7	Guarding Stars	N/A	7700000	1.8333	4200000	4
+2026-12-13	Films (English)	8	Shrek	N/A	5600000	1.5	3700000	20
+2026-12-13	Films (English)	9	The Peanuts Movie	N/A	5300000	1.4667	3600000	1
+2026-12-13	Films (English)	10	The Super Mario Galaxy Movie	N/A	5900000	1.6333	3600000	2
+2026-12-13	Films (Non-English)	1	Proxies	N/A	19700000	2.15	9200000	1
+2026-12-13	Films (Non-English)	2	Scene	N/A	12700000	2.4667	5100000	2
+2026-12-13	Films (Non-English)	3	Permafrost	N/A	5300000	1.7667	3000000	1
+2026-12-13	Films (Non-English)	4	The Hunchback, Soul of Paris	N/A	4800000	1.7667	2700000	3
+2026-12-13	Films (Non-English)	5	Secrets	N/A	5600000	2.1667	2600000	2
+2026-12-13	Films (Non-English)	6	Hope	N/A	5400000	2.6	2100000	1
+2026-12-13	Films (Non-English)	7	The Christmas Switch	N/A	3500000	1.7167	2000000	5
+2026-12-13	Films (Non-English)	8	Prahaar - The Nikam Story	N/A	4300000	2.3333	1800000	1
+2026-12-13	Films (Non-English)	9	John Doe	N/A	3700000	2.4333	1500000	1
+2026-12-13	Films (Non-English)	10	Drishyam: The Conclusion	N/A	3700000	2.45	1500000	3
+2026-12-13	TV (English)	1	Trinity	Trinity: Season 1	37400000	4.4167	8500000	2
+2026-12-13	TV (English)	2	Pride and Prejudice	Pride and Prejudice: Limited Series	43200000	5.35	8100000	2
+2026-12-13	TV (English)	3	The Murder of JonBenét Ramsey	The Murder of JonBenét Ramsey: Limited Series	43700000	5.5667	7900000	1
+2026-12-13	TV (English)	4	The Hunting Wives	The Hunting Wives: Season 2	29700000	7.5333	3900000	3
+2026-12-13	TV (English)	5	Selling Sunset	Selling Sunset: Season 10	25500000	7.25	3500000	1
+2026-12-13	TV (English)	6	Gabby’s Dollhouse: Makers and Bakers Holiday	Gabby’s Dollhouse: Makers and Bakers Holiday: Season 1	5300000	1.7	3100000	1
+2026-12-13	TV (English)	7	The Hunting Wives	The Hunting Wives: Season 1	20800000	6.6833	3100000	7
+2026-12-13	TV (English)	8	The Body	The Body: Season 1	21500000	7.3833	2900000	5
+2026-12-13	TV (English)	9	Raw	Raw: December 7, 2026	3800000	1.65	2300000	1
+2026-12-13	TV (English)	10	From	From: Season 1	18300000	8.3333	2200000	5
+2026-12-13	TV (Non-English)	1	Grifters	Grifters: Season 1	44700000	7.4167	6000000	1
+2026-12-13	TV (Non-English)	2	The December Breeze	The December Breeze: Season 1	17700000	5.8667	3000000	1
+2026-12-13	TV (Non-English)	3	The Riot	The Riot: Season 1	15800000	5.4167	2900000	1
+2026-12-13	TV (Non-English)	4	Gift	Gift: Limited Series	8600000	4.3167	2000000	1
+2026-12-13	TV (Non-English)	5	O Saathi Re: The Shape of Desire	O Saathi Re: The Shape of Desire: Season 1	7000000	3.5833	2000000	1
+2026-12-13	TV (Non-English)	6	Tantara	Tantara: Limited Series	13100000	6.85	1900000	1
+2026-12-13	TV (Non-English)	7	HONEY TRAP	HONEY TRAP: Season 1	7200000	4.35	1700000	2
+2026-12-13	TV (Non-English)	8	Alicia's Law	Alicia's Law: Season 1	21500000	14.9833	1400000	5
+2026-12-13	TV (Non-English)	9	Fool Night	Fool Night: Season 1	7200000	5.2167	1400000	2
+2026-12-13	TV (Non-English)	10	Toos: The Van der Valk Kidnapping	Toos: The Van der Valk Kidnapping: Limited Series	5900000	4.4333	1300000	3
 2026-12-06	Films (English)	1	In a Holidaze	N/A	27000000	1.7833	15100000	1
 2026-12-06	Films (English)	2	Dr. Seuss' The Grinch	N/A	14200000	1.4333	9900000	18
 2026-12-06	Films (English)	3	The Super Mario Galaxy Movie	N/A	14200000	1.6333	8700000	1
@@ -1918,7 +1958,7 @@ week	category	weekly_rank	show_title	season_title	weekly_hours_viewed	runtime	we
 2026-01-11	TV (Non-English)	7	Idol I	Idol I: 시즌 1	8300000	6.1667	1300000	3
 2026-01-11	TV (Non-English)	8	Dynamite Kiss	Dynamite Kiss: Limited Series	18800000	15.3167	1200000	9
 2026-01-11	TV (Non-English)	9	Pro Bono	Pro Bono: Limited Series	17400000	14.4833	1200000	2
-2026-01-11	TV (Non-English)	10	Starto Countdown 2025→2026	Starto Countdown 2025→2026: Season 1	2400000	2.1	1100000	1
+2026-01-11	TV (Non-English)	10	COUNTDOWN CONCERT 2025-2026 STARTO to MOVE	COUNTDOWN CONCERT 2025-2026 STARTO to MOVE: Season 1	2400000	2.1	1100000	1
 2026-01-04	Films (English)	1	Evil Influencer: The Jodi Hildebrandt Story	N/A	25500000	1.7	15000000	1
 2026-01-04	Films (English)	2	KPop Demon Hunters	N/A	15700000	1.6667	9400000	29
 2026-01-04	Films (English)	3	Wake Up Dead Man: A Knives Out Mystery	N/A	19700000	2.4333	8100000	4
@@ -3116,7 +3156,7 @@ week	category	weekly_rank	show_title	season_title	weekly_hours_viewed	runtime	we
 2025-06-15	TV (Non-English)	5	Criminal Code	Criminal Code: Season 2	15400000	6.9167	2200000	2
 2025-06-15	TV (Non-English)	6	Our Unwritten Seoul	Our Unwritten Seoul: Limited Series	21900000	10.55	2100000	3
 2025-06-15	TV (Non-English)	7	Criminal Code	Criminal Code: Season 1	10800000	7.7667	1400000	6
-2025-06-15	TV (Non-English)	8	Magic and Muscles	Magic and Muscles: Mashle: Magic And Muscles The Divine Visionary Candidate Exam Arc	6200000	4.75	1300000	1
+2025-06-15	TV (Non-English)	8	Mashle: Magic and Muscles	Mashle: Magic and Muscles: Mashle: Magic And Muscles The Divine Visionary Candidate Exam Arc	6200000	4.75	1300000	1
 2025-06-15	TV (Non-English)	9	Secrets We Keep	Secrets We Keep: Limited Series	4600000	3.7333	1200000	5
 2025-06-15	TV (Non-English)	10	Aniela	Aniela: Season 1	7400000	6.0333	1200000	1
 2025-06-08	Films (English)	1	STRAW	N/A	45500000	1.8	25300000	1
