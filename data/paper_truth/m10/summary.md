@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-15 22:34 UTC. Paper only: nothing is traded._
+_Updated 2026-12-15 22:44 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,17 +16,17 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0785 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0313 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0782 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0312 |
 | KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2706 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.165 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4387 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1647 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4395 |
 
-Open weeks marked to fair: $-9.48
+Open weeks marked to fair: $-9.51
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-12: feed 13, Kalshi 13; 2026-12-13: feed 5, Kalshi 5; 2026-12-14: feed 1, Kalshi 1)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 2 posts: median 2.0 min, 90th pct 2.5 min, max 2.6 min
@@ -37,10 +37,10 @@ Open weeks marked to fair: $-9.48
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.307 | 0.57 | 0.439 | 0.36 | - | 0.57/0.58 |  |
+| <60 | 6 | 0.309 | 0.57 | 0.440 | 0.36 | - | 0.57/0.58 |  |
 | 160+ | 6 | 0.003 | 0.02 | 0.011 | - | - | 0.02/0.03 | fair outside 3-97% |
-| 80-99 | 6 | 0.220 | 0.11 | 0.165 | 0.09 | 0.24 | 0.11/0.12 |  |
+| 80-99 | 6 | 0.219 | 0.11 | 0.165 | 0.09 | 0.24 | 0.11/0.12 |  |
 | 60-79 | 6 | 0.331 | 0.21 | 0.271 | 0.20 | - | 0.2/0.22 |  |
 | 140-159 | 6 | 0.009 | 0.03 | 0.019 | - | - | 0.03/0.04 | fair outside 3-97% |
-| 120-139 | 6 | 0.033 | 0.03 | 0.031 | - | 0.11 | 0.03/0.04 |  |
-| 100-119 | 6 | 0.097 | 0.06 | 0.079 | - | 0.15 | 0.06/0.07 |  |
+| 120-139 | 6 | 0.032 | 0.03 | 0.031 | - | 0.11 | 0.03/0.04 |  |
+| 100-119 | 6 | 0.096 | 0.06 | 0.078 | - | 0.15 | 0.06/0.07 |  |
