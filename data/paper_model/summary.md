@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-16 00:54 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-16 01:04 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -16,4 +16,9 @@ Open fills (unsettled): 0
 
 ## Offers posted this run
 
-None (outside the first 48h, or the model sees no overpriced titles).
+| title | market bid/ask | model fair | our offer | hours since open |
+|---|---|---|---|---|
+| The Hunting Wives: Season 2 | 0.01 / 0.91 | 0.06 | 0.48 | 5.1 |
+| Bad Day | 0.23 / 0.43 | 0.10 | 0.35 | 5.1 |
+| Trinity: Season 1 | 0.10 / 0.30 | 0.07 | 0.22 | 5.1 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.10 / 0.30 | 0.02 | 0.22 | 5.1 |
