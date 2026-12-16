@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-16 16:05 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 16:06 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -34,10 +34,10 @@ None.
 | title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
 |---|---|---|---|---|---|---|
 | The Hunting Wives: Season 2 | 0.32 / 0.39 | 0.23 | 0.34 | yes | 0 | 20.1 |
-| Bad Day | 0.17 / 0.33 | 0.16 | 0.27 | yes | 0 | 20.1 |
-| Dr. Seuss' The Grinch | 0.15 / 0.25 | 0.13 | 0.23 | yes | 0 | 20.1 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.03 / 0.05 | 0.03 | 0.13 | no | 128 | 20.1 |
-| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2752 | 20.1 |
+| Bad Day | 0.26 / 0.32 | 0.19 | 0.29 | yes | 0 | 20.1 |
+| Dr. Seuss' The Grinch | 0.21 / 0.25 | 0.15 | 0.25 | no | 1 | 20.1 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.03 / 0.05 | 0.03 | 0.13 | no | 335 | 20.1 |
+| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2751 | 20.1 |
 | The Hunting Wives: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2302 | 20.1 |
 | Selling Sunset: Season 10 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2419 | 20.1 |
 | Raw: 2026 - December 7, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2411 | 20.1 |
