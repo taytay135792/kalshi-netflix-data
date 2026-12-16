@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-16 05:04 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 05:05 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -33,7 +33,7 @@ None.
 |---|---|---|---|---|---|---|
 | Bad Day | 0.26 / 0.27 | 0.17 | 0.28 | no | 1 | 9.1 |
 | Dr. Seuss' The Grinch | 0.19 / 0.20 | 0.13 | 0.23 | no | 125 | 9.1 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.15 | 0.09 | 0.19 | no | 123 | 9.1 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.15 | 0.09 | 0.19 | no | 121 | 9.1 |
 | Trinity: Season 1 | 0.08 / 0.13 | 0.07 | 0.17 | no | 1010 | 9.1 |
 | The Hunting Wives: Season 2 | 0.07 / 0.08 | 0.05 | 0.15 | no | 79 | 9.1 |
 | The Hunting Wives: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2457 | 9.1 |
