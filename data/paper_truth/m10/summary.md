@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-16 14:05 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 14:15 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,13 +16,13 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0433 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0164 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2355 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1185 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.5793 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0429 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0163 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2353 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1179 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.5808 |
 
-Open weeks marked to fair: $-13.16
+Open weeks marked to fair: $-13.21
 
 ## Health
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $-13.16
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.509 | 0.65 | 0.579 | 0.50 | - | 0.64/0.65 |  |
+| <60 | 6 | 0.512 | 0.65 | 0.581 | 0.51 | - | 0.64/0.65 |  |
 | 160+ | 6 | 0.001 | 0.02 | 0.010 | - | - | 0.02/0.03 | fair outside 3-97% |
-| 80-99 | 6 | 0.137 | 0.1 | 0.118 | 0.04 | 0.19 | 0.1/0.11 |  |
-| 60-79 | 6 | 0.291 | 0.18 | 0.235 | 0.16 | - | 0.18/0.19 |  |
+| 80-99 | 6 | 0.136 | 0.1 | 0.118 | 0.04 | 0.19 | 0.1/0.11 |  |
+| 60-79 | 6 | 0.290 | 0.18 | 0.235 | 0.16 | - | 0.18/0.19 |  |
 | 140-159 | 6 | 0.003 | 0.02 | 0.011 | - | - | 0.02/0.03 | fair outside 3-97% |
 | 120-139 | 6 | 0.013 | 0.02 | 0.016 | - | - | 0.02/0.03 | fair outside 3-97% |
-| 100-119 | 6 | 0.047 | 0.04 | 0.043 | - | 0.12 | 0.04/0.05 |  |
+| 100-119 | 6 | 0.046 | 0.04 | 0.043 | - | 0.12 | 0.04/0.05 |  |

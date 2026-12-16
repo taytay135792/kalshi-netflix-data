@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-16 14:05 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 14:15 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -33,23 +33,23 @@ None.
 
 | title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
 |---|---|---|---|---|---|---|
-| Bad Day | 0.26 / 0.31 | 0.19 | 0.29 | yes | 0 | 18.1 |
-| Dr. Seuss' The Grinch | 0.21 / 0.26 | 0.15 | 0.26 | no | 60 | 18.1 |
-| The Hunting Wives: Season 2 | 0.17 / 0.18 | 0.11 | 0.22 | no | 204 | 18.1 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.03 / 0.06 | 0.03 | 0.13 | no | 2899 | 18.1 |
-| The Hunting Wives: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2392 | 18.1 |
-| Selling Sunset: Season 10 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2509 | 18.1 |
-| Raw: 2026 - December 7, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2501 | 18.1 |
-| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2521 | 18.1 |
-| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2519 | 18.1 |
-| Collect & Praise: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2516 | 18.1 |
-| 2 Broke Girls: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2360 | 18.1 |
-| The Secret Life of Bees | 0.01 / 0.03 | 0.01 | 0.12 | no | 2589 | 18.1 |
-| The Super Mario Galaxy Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2598 | 18.1 |
-| The Kitchen | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 18.1 |
-| The Peanuts Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2591 | 18.1 |
-| Shrek 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2607 | 18.1 |
-| Shrek | 0.01 / 0.03 | 0.01 | 0.12 | no | 2586 | 18.1 |
-| In a Holidaze | 0.01 / 0.03 | 0.01 | 0.12 | no | 2602 | 18.1 |
-| Gifted | 0.01 / 0.03 | 0.01 | 0.12 | no | 2444 | 18.1 |
-| Trinity: Season 1 | 0.01 / 0.02 | 0.01 | 0.11 | no | 3472 | 18.1 |
+| Bad Day | 0.26 / 0.31 | 0.19 | 0.29 | yes | 0 | 18.2 |
+| Dr. Seuss' The Grinch | 0.21 / 0.26 | 0.15 | 0.26 | no | 50 | 18.2 |
+| The Hunting Wives: Season 2 | 0.16 / 0.17 | 0.11 | 0.21 | yes | 0 | 18.2 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.03 / 0.06 | 0.03 | 0.13 | no | 2769 | 18.2 |
+| The Hunting Wives: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2392 | 18.2 |
+| Selling Sunset: Season 10 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2509 | 18.2 |
+| Raw: 2026 - December 7, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2501 | 18.2 |
+| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2521 | 18.2 |
+| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2519 | 18.2 |
+| Collect & Praise: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2516 | 18.2 |
+| 2 Broke Girls: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2360 | 18.2 |
+| The Secret Life of Bees | 0.01 / 0.03 | 0.01 | 0.12 | no | 2589 | 18.2 |
+| The Super Mario Galaxy Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2598 | 18.2 |
+| The Kitchen | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 18.2 |
+| The Peanuts Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2591 | 18.2 |
+| Shrek 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2607 | 18.2 |
+| Shrek | 0.01 / 0.03 | 0.01 | 0.12 | no | 2586 | 18.2 |
+| In a Holidaze | 0.01 / 0.03 | 0.01 | 0.12 | no | 2602 | 18.2 |
+| Gifted | 0.01 / 0.03 | 0.01 | 0.12 | no | 2444 | 18.2 |
+| Trinity: Season 1 | 0.01 / 0.02 | 0.01 | 0.11 | no | 3472 | 18.2 |
