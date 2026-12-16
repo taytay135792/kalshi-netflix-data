@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-16 02:44 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-16 02:54 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -18,5 +18,5 @@ Open fills (unsettled): 11
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| Bad Day | 0.22 / 0.37 | 0.12 | 0.32 | 6.7 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.14 | 0.03 | 0.15 | 6.7 |
+| Bad Day | 0.22 / 0.35 | 0.12 | 0.31 | 6.9 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.14 | 0.03 | 0.15 | 6.9 |
