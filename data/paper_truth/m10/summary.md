@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-16 14:45 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 14:55 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,17 +16,17 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0421 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0419 |
 | KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0159 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2397 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1166 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.584 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2396 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.1164 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.5846 |
 
-Open weeks marked to fair: $-13.42
+Open weeks marked to fair: $-13.44
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-13: feed 5, Kalshi 5; 2026-12-14: feed 1, Kalshi 1; 2026-12-15: feed 0, Kalshi 0)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 2 posts: median 2.0 min, 90th pct 2.5 min, max 2.6 min
@@ -37,9 +37,9 @@ Open weeks marked to fair: $-13.42
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.518 | 0.65 | 0.584 | 0.51 | - | 0.64/0.65 |  |
+| <60 | 6 | 0.519 | 0.65 | 0.585 | 0.51 | - | 0.64/0.65 |  |
 | 160+ | 6 | 0.001 | 0.02 | 0.010 | - | - | 0.02/0.03 | fair outside 3-97% |
-| 80-99 | 6 | 0.133 | 0.1 | 0.117 | 0.04 | 0.19 | 0.1/0.11 |  |
+| 80-99 | 6 | 0.133 | 0.1 | 0.116 | 0.04 | 0.19 | 0.1/0.11 |  |
 | 60-79 | 6 | 0.289 | 0.19 | 0.240 | 0.16 | - | 0.18/0.19 |  |
 | 140-159 | 6 | 0.003 | 0.02 | 0.011 | - | - | 0.02/0.03 | fair outside 3-97% |
 | 120-139 | 6 | 0.012 | 0.02 | 0.016 | - | - | 0.02/0.03 | fair outside 3-97% |
