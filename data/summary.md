@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-16 19:56 UTC. Paper only: nothing is traded._
+_Updated 2026-12-16 20:06 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -32,25 +32,4 @@ None.
 
 ## Offers posted this run
 
-| title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
-|---|---|---|---|---|---|---|
-| The Hunting Wives: Season 2 | 0.53 / 0.65 | 0.38 | 0.54 | yes | 0 | 23.9 |
-| Dr. Seuss' The Grinch | 0.30 / 0.33 | 0.20 | 0.31 | yes | 0 | 23.9 |
-| Bad Day | 0.22 / 0.25 | 0.15 | 0.26 | no | 2444 | 23.9 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.05 / 0.06 | 0.04 | 0.14 | no | 2009 | 23.9 |
-| The Hunting Wives: Season 1 | 0.01 / 0.04 | 0.02 | 0.12 | no | 2002 | 23.9 |
-| Raw: 2026 - December 7, 2026 | 0.01 / 0.04 | 0.02 | 0.12 | no | 2002 | 23.9 |
-| 2 Broke Girls: Season 1 | 0.01 / 0.04 | 0.02 | 0.12 | no | 2002 | 23.9 |
-| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2452 | 23.9 |
-| Selling Sunset: Season 10 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2119 | 23.9 |
-| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2131 | 23.9 |
-| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2129 | 23.9 |
-| Collect & Praise: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2126 | 23.9 |
-| The Secret Life of Bees | 0.01 / 0.03 | 0.01 | 0.12 | no | 2589 | 23.9 |
-| The Super Mario Galaxy Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2598 | 23.9 |
-| The Kitchen | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 23.9 |
-| The Peanuts Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2591 | 23.9 |
-| Shrek 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2607 | 23.9 |
-| Shrek | 0.01 / 0.03 | 0.01 | 0.12 | no | 2586 | 23.9 |
-| In a Holidaze | 0.01 / 0.03 | 0.01 | 0.12 | no | 2602 | 23.9 |
-| Gifted | 0.01 / 0.02 | 0.01 | 0.11 | no | 2681 | 23.9 |
+None - outside the first-24h window.
