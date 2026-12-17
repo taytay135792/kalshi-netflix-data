@@ -16,11 +16,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2474 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2473 |
 | KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.0611 |
-| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6812 |
+| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6813 |
 
-Open weeks marked to fair: $13.81
+Open weeks marked to fair: $13.82
 
 ## Health
 
@@ -35,7 +35,7 @@ Open weeks marked to fair: $13.81
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 29 | 0.822 | 0.54 | 0.681 | - | 0.76 | 0.51/0.54 |  |
+| <60 | 29 | 0.823 | 0.54 | 0.681 | - | 0.76 | 0.51/0.54 |  |
 | 160+ | 29 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 80-99 | 29 | 0.012 | 0.11 | 0.061 | - | - | 0.11/0.13 |  |
 | 60-79 | 29 | 0.165 | 0.33 | 0.247 | 0.17 | - | 0.31/0.33 |  |
