@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-17 12:28 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-17 12:38 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -18,6 +18,6 @@ Open fills (unsettled): 36
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| The Hunting Wives: Season 2 | 0.55 / 0.58 | 0.02 | 0.59 | 40.5 |
-| Give Me Some Sugah | 0.24 / 0.27 | 0.03 | 0.28 | 40.5 |
-| Trinity: Season 1 | 0.03 / 0.06 | 0.02 | 0.07 | 40.5 |
+| The Hunting Wives: Season 2 | 0.55 / 0.58 | 0.02 | 0.59 | 40.6 |
+| Give Me Some Sugah | 0.24 / 0.27 | 0.03 | 0.28 | 40.6 |
+| Trinity: Season 1 | 0.05 / 0.08 | 0.02 | 0.09 | 40.6 |
