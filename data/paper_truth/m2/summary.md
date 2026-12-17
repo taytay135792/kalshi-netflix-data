@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-17 14:07 UTC. Paper only: nothing is traded._
+_Updated 2026-12-17 14:17 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,12 +16,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0668 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0181 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.3507 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4044 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.066 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0178 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.351 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4063 |
 
-Open weeks marked to fair: $-10.51
+Open weeks marked to fair: $-10.58
 
 ## Health
 
@@ -36,10 +36,10 @@ Open weeks marked to fair: $-10.51
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 28 | 0.329 | 0.48 | 0.404 | 0.33 | - | 0.44/0.46 |  |
+| <60 | 28 | 0.333 | 0.48 | 0.406 | 0.33 | - | 0.44/0.46 |  |
 | 160+ | 28 | 0.001 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 80-99 | 28 | 0.196 | 0.15 | 0.173 | 0.10 | 0.25 | 0.15/0.19 |  |
-| 60-79 | 28 | 0.391 | 0.31 | 0.351 | 0.28 | 0.43 | 0.28/0.31 |  |
-| 140-159 | 28 | 0.004 | 0.01 | 0.007 | - | - | 0.01/0.02 | fair outside 3-97% |
+| 80-99 | 28 | 0.194 | 0.15 | 0.172 | 0.10 | 0.25 | 0.15/0.19 |  |
+| 60-79 | 28 | 0.392 | 0.31 | 0.351 | 0.28 | 0.43 | 0.28/0.31 |  |
+| 140-159 | 28 | 0.003 | 0.01 | 0.007 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 120-139 | 28 | 0.016 | 0.02 | 0.018 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 28 | 0.064 | 0.07 | 0.067 | - | 0.14 | 0.05/0.06 |  |
+| 100-119 | 28 | 0.062 | 0.07 | 0.066 | - | 0.14 | 0.05/0.06 |  |
