@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-17 14:47 UTC. Paper only: nothing is traded._
+_Updated 2026-12-17 14:57 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,12 +16,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0648 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0173 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.3514 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.3995 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0645 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0172 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.3515 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.4002 |
 
-Open weeks marked to fair: $-10.45
+Open weeks marked to fair: $-10.48
 
 ## Health
 
@@ -36,10 +36,10 @@ Open weeks marked to fair: $-10.45
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 28 | 0.339 | 0.46 | 0.400 | 0.32 | - | 0.43/0.46 |  |
+| <60 | 28 | 0.340 | 0.46 | 0.400 | 0.33 | - | 0.44/0.46 |  |
 | 160+ | 28 | 0.001 | - | 0.001 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 80-99 | 28 | 0.190 | 0.15 | 0.170 | 0.10 | 0.25 | 0.15/0.18 |  |
-| 60-79 | 28 | 0.393 | 0.31 | 0.351 | 0.28 | 0.43 | 0.29/0.31 |  |
+| 80-99 | 28 | 0.190 | 0.15 | 0.170 | 0.09 | 0.24 | 0.15/0.17 |  |
+| 60-79 | 28 | 0.393 | 0.31 | 0.351 | 0.28 | 0.43 | 0.28/0.32 |  |
 | 140-159 | 28 | 0.003 | - | 0.003 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 120-139 | 28 | 0.015 | 0.02 | 0.017 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 28 | 0.060 | 0.07 | 0.065 | - | 0.14 | 0.05/0.06 |  |
+| 120-139 | 28 | 0.014 | 0.02 | 0.017 | - | - | 0.01/0.02 | fair outside 3-97% |
+| 100-119 | 28 | 0.059 | 0.07 | 0.065 | - | 0.14 | 0.05/0.06 |  |
