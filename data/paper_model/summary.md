@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-17 11:58 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-17 12:08 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -18,7 +18,7 @@ Open fills (unsettled): 36
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| The Hunting Wives: Season 2 | 0.57 / 0.59 | 0.02 | 0.60 | 40.0 |
-| Give Me Some Sugah | 0.24 / 0.28 | 0.05 | 0.28 | 40.0 |
-| A Deadly Affair: The Pamela Smart Story | 0.05 / 0.14 | 0.04 | 0.12 | 40.0 |
-| Trinity: Season 1 | 0.05 / 0.09 | 0.02 | 0.09 | 40.0 |
+| The Hunting Wives: Season 2 | 0.56 / 0.58 | 0.02 | 0.59 | 40.1 |
+| Give Me Some Sugah | 0.24 / 0.29 | 0.05 | 0.29 | 40.1 |
+| A Deadly Affair: The Pamela Smart Story | 0.05 / 0.12 | 0.04 | 0.11 | 40.1 |
+| Trinity: Season 1 | 0.05 / 0.09 | 0.02 | 0.09 | 40.1 |
