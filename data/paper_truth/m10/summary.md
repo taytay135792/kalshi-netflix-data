@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-18 03:10 UTC. Paper only: nothing is traded._
+_Updated 2026-12-18 03:20 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,13 +16,13 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0303 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0302 |
 | KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0067 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.3026 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0859 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.5792 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.3018 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0855 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.5806 |
 
-Open weeks marked to fair: $-15.46
+Open weeks marked to fair: $-15.49
 
 ## Health
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $-15.46
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 30 | 0.528 | 0.63 | 0.579 | 0.50 | - | 0.63/0.67 |  |
-| 160+ | 30 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 80-99 | 30 | 0.102 | 0.07 | 0.086 | 0.01 | 0.16 | 0.06/0.07 |  |
-| 60-79 | 30 | 0.345 | 0.26 | 0.303 | 0.23 | 0.38 | 0.24/0.27 |  |
+| <60 | 30 | 0.531 | 0.63 | 0.581 | 0.51 | - | 0.68/0.69 |  |
+| 160+ | 30 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.03 | fair outside 3-97% |
+| 80-99 | 30 | 0.101 | 0.07 | 0.086 | 0.01 | 0.16 | 0.06/0.07 |  |
+| 60-79 | 30 | 0.344 | 0.26 | 0.302 | 0.22 | 0.38 | 0.22/0.23 |  |
 | 140-159 | 30 | 0.001 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 120-139 | 30 | 0.003 | 0.01 | 0.007 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 30 | 0.021 | 0.04 | 0.030 | - | 0.11 | 0.03/0.04 |  |
+| 100-119 | 30 | 0.020 | 0.04 | 0.030 | - | 0.11 | 0.03/0.04 |  |
