@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-18 12:00 UTC. Paper only: nothing is traded._
+_Updated 2026-12-18 12:10 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,13 +16,13 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0213 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0051 |
-| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.2299 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0831 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.6192 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0304 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0049 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.2293 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0659 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.6263 |
 
-Open weeks marked to fair: $-15.21
+Open weeks marked to fair: $-15.20
 
 ## Health
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $-15.21
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 30 | 0.619 | - | 0.619 | 0.54 | - | 0.65/0.72 |  |
+| <60 | 30 | 0.623 | 0.63 | 0.626 | 0.55 | - | 0.6/0.67 |  |
 | 160+ | 30 | 0.000 | - | 0.000 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 80-99 | 30 | 0.083 | - | 0.083 | 0.01 | 0.16 | 0.04/0.05 |  |
-| 60-79 | 30 | 0.270 | 0.19 | 0.230 | 0.15 | 0.30 | 0.18/0.19 |  |
+| 80-99 | 30 | 0.082 | 0.05 | 0.066 | - | 0.14 | 0.04/0.05 |  |
+| 60-79 | 30 | 0.269 | 0.19 | 0.229 | 0.15 | 0.30 | 0.2/0.24 |  |
 | 140-159 | 30 | 0.001 | - | 0.001 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 120-139 | 30 | 0.005 | - | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 30 | 0.021 | - | 0.021 | - | - | 0.03/0.04 | fair outside 3-97% |
+| 100-119 | 30 | 0.021 | 0.04 | 0.030 | - | 0.11 | 0.03/0.04 |  |
