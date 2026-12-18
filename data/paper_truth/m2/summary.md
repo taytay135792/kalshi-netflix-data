@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-18 09:49 UTC. Paper only: nothing is traded._
+_Updated 2026-12-18 09:59 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,12 +16,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0269 |
-| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.008 |
+| KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0237 |
+| KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.006 |
 | KXTRUTHSOCIAL-26DEC19-B69 | -20 | 0.2318 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.6284 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.6286 |
 
-Open weeks marked to fair: $-14.72
+Open weeks marked to fair: $-14.83
 
 ## Health
 
@@ -36,10 +36,10 @@ Open weeks marked to fair: $-14.72
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 30 | 0.607 | 0.65 | 0.628 | 0.55 | - | 0.65/0.72 |  |
-| 160+ | 30 | 0.001 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
+| <60 | 30 | 0.607 | 0.65 | 0.629 | 0.55 | - | 0.65/0.72 |  |
+| 160+ | 30 | 0.001 | - | 0.001 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 80-99 | 30 | 0.088 | 0.05 | 0.069 | - | 0.14 | 0.04/0.05 |  |
 | 60-79 | 30 | 0.274 | 0.19 | 0.232 | 0.16 | 0.31 | 0.18/0.19 |  |
-| 140-159 | 30 | 0.002 | 0.01 | 0.006 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 120-139 | 30 | 0.006 | 0.01 | 0.008 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 30 | 0.024 | 0.03 | 0.027 | - | - | 0.03/0.04 | fair outside 3-97% |
+| 140-159 | 30 | 0.002 | - | 0.002 | - | - | 0.01/0.02 | fair outside 3-97% |
+| 120-139 | 30 | 0.006 | - | 0.006 | - | - | 0.01/0.02 | fair outside 3-97% |
+| 100-119 | 30 | 0.024 | - | 0.024 | - | - | 0.03/0.04 | fair outside 3-97% |
