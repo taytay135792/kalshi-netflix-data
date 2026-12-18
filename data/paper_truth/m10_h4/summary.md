@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-18 12:21 UTC. Paper only: nothing is traded._
+_Updated 2026-12-18 12:31 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,11 +16,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2135 |
-| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.0406 |
-| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6699 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.2106 |
+| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.0397 |
+| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.6838 |
 
-Open weeks marked to fair: $14.89
+Open weeks marked to fair: $15.33
 
 ## Health
 
@@ -35,10 +35,10 @@ Open weeks marked to fair: $14.89
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 35 | 0.790 | 0.55 | 0.670 | - | - | 0.52/0.58 | 5 new post(s) in the last 30 min |
+| <60 | 35 | 0.798 | 0.57 | 0.684 | - | - | 0.55/0.63 | 5 new post(s) in the last 30 min |
 | 160+ | 35 | 0.000 | 0.02 | 0.010 | - | - | 0.01/0.02 | 5 new post(s) in the last 30 min |
-| 80-99 | 35 | 0.021 | 0.06 | 0.041 | - | - | 0.05/0.06 | 5 new post(s) in the last 30 min |
-| 60-79 | 35 | 0.187 | 0.24 | 0.213 | - | - | 0.23/0.24 | 5 new post(s) in the last 30 min |
+| 80-99 | 35 | 0.019 | 0.06 | 0.040 | - | - | 0.05/0.06 | 5 new post(s) in the last 30 min |
+| 60-79 | 35 | 0.181 | 0.24 | 0.211 | - | - | 0.23/0.24 | 5 new post(s) in the last 30 min |
 | 140-159 | 35 | 0.000 | 0.02 | 0.010 | - | - | 0.01/0.02 | 5 new post(s) in the last 30 min |
 | 120-139 | 35 | 0.000 | 0.02 | 0.010 | - | - | 0.01/0.02 | 5 new post(s) in the last 30 min |
 | 100-119 | 35 | 0.002 | 0.04 | 0.021 | - | - | 0.03/0.04 | 5 new post(s) in the last 30 min |
