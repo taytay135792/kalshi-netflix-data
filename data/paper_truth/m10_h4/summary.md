@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-19 20:13 UTC. Paper only: nothing is traded._
+_Updated 2026-12-19 20:23 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,11 +16,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.0734 |
-| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.0051 |
-| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.9065 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.0921 |
+| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.005 |
+| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.9079 |
 
-Open weeks marked to fair: $25.20
+Open weeks marked to fair: $24.77
 
 ## Health
 
@@ -35,10 +35,10 @@ Open weeks marked to fair: $25.20
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 43 | 0.983 | 0.83 | 0.906 | - | - | 0.79/0.85 | 2 new post(s) in the last 30 min |
-| 160+ | 43 | 0.000 | 0.01 | 0.005 | - | - | /0.01 | 2 new post(s) in the last 30 min |
+| <60 | 43 | 0.986 | 0.83 | 0.908 | - | - | 0.83/0.86 | 2 new post(s) in the last 30 min |
+| 160+ | 43 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
 | 80-99 | 43 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.05 | 2 new post(s) in the last 30 min |
-| 60-79 | 43 | 0.017 | 0.13 | 0.073 | - | - | 0.11/0.13 | 2 new post(s) in the last 30 min |
+| 60-79 | 43 | 0.014 | 0.17 | 0.092 | - | - | 0.11/0.16 | 2 new post(s) in the last 30 min |
 | 140-159 | 43 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
 | 120-139 | 43 | 0.000 | 0.01 | 0.005 | - | - | /0.01 | 2 new post(s) in the last 30 min |
 | 100-119 | 43 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.03 | 2 new post(s) in the last 30 min |
