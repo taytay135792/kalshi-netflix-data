@@ -18,15 +18,15 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 |---|---|---|
 | KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0108 |
 | KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0051 |
-| KXTRUTHSOCIAL-26DEC19-B69 | +7 | 0.1237 |
-| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0219 |
-| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.8435 |
+| KXTRUTHSOCIAL-26DEC19-B69 | +7 | 0.1236 |
+| KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0218 |
+| KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.8437 |
 
 Open weeks marked to fair: $-20.86
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-16: feed 13, Kalshi 13; 2026-12-17: feed 11, Kalshi 11; 2026-12-18: feed 10, Kalshi 10)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 37 posts: median 1.7 min, 90th pct 2.7 min, max 11.5 min
