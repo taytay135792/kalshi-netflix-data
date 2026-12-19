@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-19 04:42 UTC. Paper only: nothing is traded._
+_Updated 2026-12-19 04:43 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,7 +18,7 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 |---|---|---|
 | KXTRUTHSOCIAL-26DEC19-B109 | +22 | 0.0038 |
 | KXTRUTHSOCIAL-26DEC19-B129 | +15 | 0.0004 |
-| KXTRUTHSOCIAL-26DEC19-B69 | +7 | 0.2173 |
+| KXTRUTHSOCIAL-26DEC19-B69 | +7 | 0.2172 |
 | KXTRUTHSOCIAL-26DEC19-B89 | +1 | 0.0564 |
 | KXTRUTHSOCIAL-26DEC19-T60 | -25 | 0.7392 |
 
@@ -26,7 +26,7 @@ Open weeks marked to fair: $-17.81
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-15: feed 0, Kalshi 0; 2026-12-16: feed 13, Kalshi 13; 2026-12-17: feed 11, Kalshi 11)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 36 posts: median 1.7 min, 90th pct 2.7 min, max 11.5 min
@@ -40,7 +40,7 @@ Open weeks marked to fair: $-17.81
 | <60 | 40 | 0.728 | 0.75 | 0.739 | 0.66 | - | 0.74/0.75 |  |
 | 160+ | 40 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 80-99 | 40 | 0.033 | 0.08 | 0.056 | - | 0.13 | 0.04/0.07 |  |
-| 60-79 | 40 | 0.235 | 0.2 | 0.217 | - | 0.29 | 0.16/0.2 |  |
+| 60-79 | 40 | 0.234 | 0.2 | 0.217 | - | 0.29 | 0.16/0.2 |  |
 | 140-159 | 40 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 120-139 | 40 | 0.000 | - | 0.000 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 100-119 | 40 | 0.004 | - | 0.004 | - | - | 0.02/0.04 | fair outside 3-97% |
