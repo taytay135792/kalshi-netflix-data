@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-19 23:44 UTC. Paper only: nothing is traded._
+_Updated 2026-12-19 23:54 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -16,11 +16,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.1419 |
-| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.015 |
-| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.8931 |
+| KXTRUTHSOCIAL-26DEC19-B69 | -25 | 0.1338 |
+| KXTRUTHSOCIAL-26DEC19-B89 | -25 | 0.005 |
+| KXTRUTHSOCIAL-26DEC19-T60 | +25 | 0.8712 |
 
-Open weeks marked to fair: $22.90
+Open weeks marked to fair: $22.81
 
 ## Health
 
@@ -35,10 +35,10 @@ Open weeks marked to fair: $22.90
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 52 | 0.976 | 0.81 | 0.893 | - | - | 0.73/0.76 | 2 new post(s) in the last 30 min |
+| <60 | 52 | 0.982 | 0.76 | 0.871 | - | - | 0.74/0.8 | 2 new post(s) in the last 30 min |
 | 160+ | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
-| 80-99 | 52 | 0.000 | 0.03 | 0.015 | - | - | 0.01/0.03 | 2 new post(s) in the last 30 min |
-| 60-79 | 52 | 0.024 | 0.26 | 0.142 | - | - | 0.25/0.26 | 2 new post(s) in the last 30 min |
+| 80-99 | 52 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.03 | 2 new post(s) in the last 30 min |
+| 60-79 | 52 | 0.018 | 0.25 | 0.134 | - | - | 0.2/0.26 | 2 new post(s) in the last 30 min |
 | 140-159 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
 | 120-139 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
 | 100-119 | 52 | 0.000 | 0.01 | 0.005 | - | - | /0.03 | 2 new post(s) in the last 30 min |
