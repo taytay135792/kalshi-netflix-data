@@ -19,7 +19,7 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: feed count off on 2026-12-19 (feed 10, Kalshi 12) (2026-12-17: feed 11, Kalshi 11; 2026-12-18: feed 10, Kalshi 10; 2026-12-19: feed 10, Kalshi 12)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 54 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
@@ -30,10 +30,10 @@ None.
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.053 | 0.25 | 0.151 | - | - | 0.23/0.25 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| <60 | 6 | 0.053 | 0.25 | 0.152 | - | - | 0.23/0.25 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 160+ | 6 | 0.027 | 0.1 | 0.063 | - | - | 0.1/0.11 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 80-99 | 6 | 0.290 | 0.2 | 0.245 | - | - | 0.16/0.22 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 60-79 | 6 | 0.192 | 0.26 | 0.226 | - | - | 0.24/0.25 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 140-159 | 6 | 0.057 | 0.07 | 0.064 | - | - | 0.06/0.07 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 120-139 | 6 | 0.137 | 0.09 | 0.113 | - | - | 0.09/0.12 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 100-119 | 6 | 0.244 | 0.12 | 0.182 | - | - | 0.12/0.15 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 100-119 | 6 | 0.243 | 0.12 | 0.182 | - | - | 0.12/0.15 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
