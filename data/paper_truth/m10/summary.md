@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-19 23:54 UTC. Paper only: nothing is traded._
+_Updated 2026-12-20 00:04 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -24,9 +24,9 @@ Open weeks marked to fair: $-20.96
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-16: feed 13, Kalshi 13; 2026-12-17: feed 11, Kalshi 11; 2026-12-18: feed 10, Kalshi 10)
-- Posts in the last 30 min: 2
+- Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 48 posts: median 1.8 min, 90th pct 2.8 min, max 11.5 min
 - Feed delay (10-minute poller): 48 posts: median 5.3 min, 90th pct 10.3 min, max 17.3 min
 - Posts known to the model: 12032 (latest 2026-12-19 18:26:26.173000-05:00)
@@ -35,10 +35,10 @@ Open weeks marked to fair: $-20.96
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 52 | 0.943 | 0.76 | 0.851 | - | - | 0.74/0.8 | 2 new post(s) in the last 30 min |
-| 160+ | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
-| 80-99 | 52 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.03 | 2 new post(s) in the last 30 min |
-| 60-79 | 52 | 0.057 | 0.25 | 0.154 | - | - | 0.2/0.26 | 2 new post(s) in the last 30 min |
-| 140-159 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
-| 120-139 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 2 new post(s) in the last 30 min |
-| 100-119 | 52 | 0.000 | 0.01 | 0.005 | - | - | /0.03 | 2 new post(s) in the last 30 min |
+| <60 | 52 | 0.957 | 0.8 | 0.878 | - | - | 0.74/0.81 | late in week: reduce only |
+| 160+ | 52 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
+| 80-99 | 52 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.03 | fair outside 3-97% |
+| 60-79 | 52 | 0.043 | 0.2 | 0.122 | - | - | 0.2/0.26 | late in week: reduce only |
+| 140-159 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
+| 120-139 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
+| 100-119 | 52 | 0.000 | 0.01 | 0.005 | - | - | /0.03 | fair outside 3-97% |
