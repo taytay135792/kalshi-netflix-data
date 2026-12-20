@@ -26,7 +26,7 @@
   "feed_problem": "",
   "posts_last_30min": 0
  },
- "last_run": "2026-12-20T04:53:12.818239+00:00",
+ "last_run": "2026-12-20T05:03:12.818766+00:00",
  "last_trade": {
   "KXTRUTHSOCIAL-26DEC19-B109": {
    "cursor_ts": "2026-12-19T21:50:46.095083Z",
@@ -64,78 +64,7 @@
    "ts": "2026-12-20T04:52:48.437939Z"
   }
  },
- "live": {
-  "KXTRUTHSOCIAL-26DEC19-B109": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.08,
-   "bid_on": false,
-   "fair": 0.0,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-B129": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.08,
-   "bid_on": false,
-   "fair": 0.0,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-B149": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.08,
-   "bid_on": false,
-   "fair": 0.0,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-B69": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.07,
-   "bid_on": false,
-   "fair": 0.0050000000000141,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-B89": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.08,
-   "bid_on": false,
-   "fair": 0.0,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-T160": {
-   "ask": 0.08,
-   "ask_on": false,
-   "bid": -0.08,
-   "bid_on": false,
-   "fair": 0.0,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC19-T60": {
-   "ask": 1.07,
-   "ask_on": false,
-   "bid": 0.92,
-   "bid_on": false,
-   "fair": 0.9949999999999859,
-   "reduce_only": true,
-   "ts": "2026-12-20T04:53:12.818239+00:00",
-   "valid_until": "2026-12-20T05:00:12.818239+00:00"
-  }
- },
+ "live": {},
  "pos": {
   "KXTRUTHSOCIAL-26DEC19-B109": 22.0,
   "KXTRUTHSOCIAL-26DEC19-B129": 15.0,
