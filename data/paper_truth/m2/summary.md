@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-20 07:23 UTC. Paper only: nothing is traded._
+_Updated 2026-12-20 07:33 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -19,8 +19,8 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.2 min ago (ok)
-- Count check vs Kalshi daily settlements: ok (2026-12-17: feed 11, Kalshi 11; 2026-12-18: feed 10, Kalshi 10; 2026-12-19: feed 11, Kalshi 12)
+- Feed: last good poll 0.1 min ago (ok)
+- Count check vs Kalshi daily settlements: feed count off on 2026-12-19 (feed 10, Kalshi 12) (2026-12-17: feed 11, Kalshi 11; 2026-12-18: feed 10, Kalshi 10; 2026-12-19: feed 10, Kalshi 12)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 49 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
 - Feed delay (10-minute poller): 49 posts: median 5.4 min, 90th pct 10.3 min, max 17.3 min
