@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-20 06:03 UTC. Paper only: nothing is traded._
+_Updated 2026-12-20 06:13 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -29,7 +29,7 @@ Open weeks marked to fair: $-19.25
 - Posts in the last 30 min: 1
 - Feed delay (2-minute poller): 49 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
 - Feed delay (10-minute poller): 49 posts: median 5.4 min, 90th pct 10.3 min, max 17.3 min
-- Posts known to the model: 12033 (latest 2026-12-20 00:47:57.270000-05:00)
+- Posts known to the model: 12032 (latest 2026-12-20 00:47:57.270000-05:00)
 
 ## Quotes this refresh
 
