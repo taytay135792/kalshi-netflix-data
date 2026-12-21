@@ -19,7 +19,7 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: feed count off on 2026-12-19 (feed 10, Kalshi 12) (2026-12-18: feed 10, Kalshi 10; 2026-12-19: feed 10, Kalshi 12; 2026-12-20: feed 27, Kalshi 27)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 78 posts: median 1.8 min, 90th pct 2.9 min, max 11.5 min
