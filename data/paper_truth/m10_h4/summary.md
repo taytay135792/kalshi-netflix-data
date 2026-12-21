@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-21 18:57 UTC. Paper only: nothing is traded._
+_Updated 2026-12-21 19:07 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -30,10 +30,10 @@ None.
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 30 | 0.021 | 0.02 | 0.021 | - | - | 0.02/0.03 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| <60 | 30 | 0.021 | 0.04 | 0.031 | - | - | 0.02/0.04 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 160+ | 30 | 0.007 | 0.11 | 0.059 | - | - | 0.11/0.12 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 80-99 | 30 | 0.371 | 0.22 | 0.296 | - | - | 0.22/0.24 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 60-79 | 30 | 0.208 | 0.35 | 0.279 | - | - | 0.26/0.31 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 140-159 | 30 | 0.028 | 0.06 | 0.044 | - | - | 0.05/0.07 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 120-139 | 30 | 0.104 | 0.13 | 0.117 | - | - | 0.12/0.13 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 100-119 | 30 | 0.261 | 0.18 | 0.220 | - | - | 0.18/0.2 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 80-99 | 30 | 0.372 | 0.24 | 0.306 | - | - | 0.22/0.24 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 60-79 | 30 | 0.209 | 0.26 | 0.235 | - | - | 0.26/0.33 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 140-159 | 30 | 0.028 | 0.06 | 0.044 | - | - | 0.04/0.06 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 120-139 | 30 | 0.103 | 0.13 | 0.117 | - | - | 0.12/0.13 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 100-119 | 30 | 0.260 | 0.18 | 0.220 | - | - | 0.18/0.2 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
