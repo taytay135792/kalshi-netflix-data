@@ -14,9 +14,9 @@
   "count_problem": "feed count off on 2026-12-19 (feed 10, Kalshi 12)",
   "feed_age_min": 0.0,
   "feed_problem": "",
-  "posts_last_30min": 4
+  "posts_last_30min": 3
  },
- "last_run": "2026-12-21T04:56:11.840191+00:00",
+ "last_run": "2026-12-21T05:06:11.864113+00:00",
  "last_trade": {
   "KXTRUTHSOCIAL-26DEC19-B109": {
    "cursor_ts": "2026-12-19T21:50:46.095083Z",
@@ -59,9 +59,9 @@
    "ts": "2026-12-21T04:41:23.961695Z"
   },
   "KXTRUTHSOCIAL-26DEC26-B129": {
-   "cursor_ts": "2026-12-21T04:44:16.33125Z",
-   "price": 0.14,
-   "ts": "2026-12-21T04:44:16.33125Z"
+   "cursor_ts": "2026-12-21T05:05:41.9462Z",
+   "price": 0.16,
+   "ts": "2026-12-21T05:05:41.9462Z"
   },
   "KXTRUTHSOCIAL-26DEC26-B149": {
    "cursor_ts": "2026-12-21T04:19:24.215356Z",
@@ -69,9 +69,9 @@
    "ts": "2026-12-21T04:19:24.215356Z"
   },
   "KXTRUTHSOCIAL-26DEC26-B69": {
-   "cursor_ts": "2026-12-21T04:28:00.49918Z",
-   "price": 0.25,
-   "ts": "2026-12-21T04:28:00.49918Z"
+   "cursor_ts": "2026-12-21T04:58:58.117928Z",
+   "price": 0.2,
+   "ts": "2026-12-21T04:58:58.117928Z"
   },
   "KXTRUTHSOCIAL-26DEC26-B89": {
    "cursor_ts": "2026-12-21T04:45:09.557595Z",
@@ -84,81 +84,81 @@
    "ts": "2026-12-21T04:19:24.21506Z"
   },
   "KXTRUTHSOCIAL-26DEC26-T60": {
-   "cursor_ts": "2026-12-21T04:53:45.571135Z",
+   "cursor_ts": "2026-12-21T05:05:41.74914Z",
    "price": 0.09,
-   "ts": "2026-12-21T04:53:45.571135Z"
+   "ts": "2026-12-21T05:05:41.74914Z"
   }
  },
  "live": {
   "KXTRUTHSOCIAL-26DEC26-B109": {
-   "ask": 0.32,
-   "ask_on": false,
-   "bid": 0.17,
-   "bid_on": false,
-   "fair": 0.2452207973663544,
-   "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC26-B129": {
-   "ask": 0.25,
-   "ask_on": false,
-   "bid": 0.1,
-   "bid_on": false,
-   "fair": 0.17736521149945322,
-   "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC26-B149": {
-   "ask": 0.17,
-   "ask_on": false,
-   "bid": 0.02,
-   "bid_on": false,
-   "fair": 0.09255159087339912,
-   "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC26-B69": {
-   "ask": 0.24,
-   "ask_on": false,
-   "bid": 0.09,
-   "bid_on": false,
-   "fair": 0.16446713933895651,
-   "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
-  },
-  "KXTRUTHSOCIAL-26DEC26-B89": {
    "ask": 0.31,
    "ask_on": false,
    "bid": 0.16,
    "bid_on": false,
-   "fair": 0.23022473191166737,
+   "fair": 0.23388301657395713,
    "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
+  },
+  "KXTRUTHSOCIAL-26DEC26-B129": {
+   "ask": 0.26,
+   "ask_on": false,
+   "bid": 0.11,
+   "bid_on": false,
+   "fair": 0.18792151229557563,
+   "reduce_only": false,
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
+  },
+  "KXTRUTHSOCIAL-26DEC26-B149": {
+   "ask": 0.18,
+   "ask_on": false,
+   "bid": 0.03,
+   "bid_on": false,
+   "fair": 0.10060377258204325,
+   "reduce_only": false,
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
+  },
+  "KXTRUTHSOCIAL-26DEC26-B69": {
+   "ask": 0.21,
+   "ask_on": false,
+   "bid": 0.06,
+   "bid_on": false,
+   "fair": 0.13783093811379657,
+   "reduce_only": false,
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
+  },
+  "KXTRUTHSOCIAL-26DEC26-B89": {
+   "ask": 0.29,
+   "ask_on": false,
+   "bid": 0.14,
+   "bid_on": false,
+   "fair": 0.21883666920521855,
+   "reduce_only": false,
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
   },
   "KXTRUTHSOCIAL-26DEC26-T160": {
-   "ask": 0.17,
+   "ask": 0.19,
    "ask_on": false,
-   "bid": 0.02,
+   "bid": 0.04,
    "bid_on": false,
-   "fair": 0.09754251268885916,
+   "fair": 0.1129522430087831,
    "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
   },
   "KXTRUTHSOCIAL-26DEC26-T60": {
    "ask": 0.12,
    "ask_on": false,
    "bid": -0.03,
    "bid_on": false,
-   "fair": 0.047628016321310224,
+   "fair": 0.047971848220625835,
    "reduce_only": false,
-   "ts": "2026-12-21T04:56:11.840191+00:00",
-   "valid_until": "2026-12-21T05:11:11.840191+00:00"
+   "ts": "2026-12-21T05:06:11.864113+00:00",
+   "valid_until": "2026-12-21T05:21:11.864113+00:00"
   }
  },
  "pos": {}
