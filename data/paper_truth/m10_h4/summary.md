@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-21 04:46 UTC. Paper only: nothing is traded._
+_Updated 2026-12-21 04:56 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -30,10 +30,10 @@ None.
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 27 | 0.080 | 0.07 | 0.075 | - | - | 0.06/0.09 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| <60 | 27 | 0.080 | 0.09 | 0.085 | - | - | 0.06/0.09 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 160+ | 27 | 0.000 | 0.14 | 0.070 | - | - | 0.14/0.15 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 80-99 | 27 | 0.365 | 0.22 | 0.292 | - | - | 0.21/0.22 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 60-79 | 27 | 0.395 | 0.25 | 0.323 | - | - | 0.18/0.19 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 140-159 | 27 | 0.003 | 0.08 | 0.042 | - | - | 0.08/0.11 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 120-139 | 27 | 0.026 | 0.14 | 0.083 | - | - | 0.13/0.15 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 60-79 | 27 | 0.396 | 0.25 | 0.323 | - | - | 0.18/0.2 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 140-159 | 27 | 0.003 | 0.08 | 0.042 | - | - | 0.09/0.11 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 120-139 | 27 | 0.026 | 0.14 | 0.083 | - | - | 0.14/0.15 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 100-119 | 27 | 0.130 | 0.19 | 0.160 | - | - | 0.15/0.19 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
