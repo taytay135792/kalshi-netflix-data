@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-22 17:28 UTC. Paper only: nothing is traded._
+_Updated 2026-12-22 17:38 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -21,19 +21,19 @@ None.
 
 - Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: feed count off on 2026-12-19 (feed 10, Kalshi 12) (2026-12-19: feed 10, Kalshi 12; 2026-12-20: feed 27, Kalshi 27; 2026-12-21: feed 8, Kalshi 8)
-- Posts in the last 30 min: 0
-- Feed delay (2-minute poller): 85 posts: median 1.8 min, 90th pct 2.9 min, max 11.5 min
+- Posts in the last 30 min: 1
+- Feed delay (2-minute poller): 86 posts: median 1.8 min, 90th pct 2.9 min, max 11.5 min
 - Feed delay (10-minute poller): 85 posts: median 6.6 min, 90th pct 10.4 min, max 18.3 min
-- Posts known to the model: 12067 (latest 2026-12-22 11:44:39.199000-05:00)
+- Posts known to the model: 12068 (latest 2026-12-22 12:31:03.700000-05:00)
 
 ## Quotes this refresh
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 37 | 0.008 | 0.04 | 0.024 | - | - | 0.04/0.05 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 160+ | 37 | 0.021 | 0.09 | 0.056 | - | - | 0.06/0.07 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 80-99 | 37 | 0.327 | 0.28 | 0.304 | - | - | 0.28/0.29 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 60-79 | 37 | 0.138 | 0.3 | 0.219 | - | - | 0.28/0.3 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 140-159 | 37 | 0.056 | 0.05 | 0.053 | - | - | 0.05/0.06 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 120-139 | 37 | 0.154 | 0.11 | 0.132 | - | - | 0.11/0.12 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 100-119 | 37 | 0.296 | 0.22 | 0.258 | - | - | 0.2/0.23 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| <60 | 38 | 0.006 | 0.04 | 0.023 | - | - | 0.03/0.05 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 160+ | 38 | 0.022 | 0.09 | 0.056 | - | - | 0.06/0.07 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 80-99 | 38 | 0.322 | 0.28 | 0.301 | - | - | 0.28/0.29 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 60-79 | 38 | 0.126 | 0.28 | 0.203 | - | - | 0.28/0.3 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 140-159 | 38 | 0.060 | 0.05 | 0.055 | - | - | 0.05/0.06 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 120-139 | 38 | 0.161 | 0.11 | 0.136 | - | - | 0.11/0.12 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 100-119 | 38 | 0.302 | 0.22 | 0.261 | - | - | 0.2/0.23 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
