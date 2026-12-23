@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-23 07:51 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 07:52 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -36,16 +36,16 @@ None.
 |---|---|---|---|---|---|---|
 | Give Me Some Sugah | 0.33 / 0.36 | 0.22 | 0.34 | yes | 0 | 11.8 |
 | Dr. Seuss' The Grinch | 0.32 / 0.34 | 0.21 | 0.33 | yes | 0 | 11.8 |
-| Raising The Cannons: Season 1 | 0.19 / 0.20 | 0.13 | 0.23 | no | 291 | 11.8 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.11 / 0.16 | 0.09 | 0.19 | no | 227 | 11.8 |
-| WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 11.8 |
-| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 11.8 |
-| The Hunting Wives: Season 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2658 | 11.8 |
-| Raw: 2026 - December 14, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2560 | 11.8 |
-| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 11.8 |
-| Ms. Rachel: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 11.8 |
-| Eastbound & Down: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2659 | 11.8 |
-| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 11.8 |
+| Raising The Cannons: Season 1 | 0.19 / 0.20 | 0.13 | 0.23 | no | 291 | 11.9 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.11 / 0.16 | 0.09 | 0.19 | no | 360 | 11.9 |
+| WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 11.9 |
+| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 11.9 |
+| The Hunting Wives: Season 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2658 | 11.9 |
+| Raw: 2026 - December 14, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2560 | 11.9 |
+| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 11.9 |
+| Ms. Rachel: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 11.9 |
+| Eastbound & Down: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2659 | 11.9 |
+| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 11.9 |
 | Bad Day | 0.01 / 0.03 | 0.01 | 0.12 | no | 2148 | 11.8 |
 | A Deadly Affair: The Pamela Smart Story | 0.01 / 0.03 | 0.01 | 0.12 | no | 2066 | 11.8 |
 | The Super Mario Galaxy Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2224 | 11.8 |
