@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-23 03:11 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 03:21 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -34,23 +34,23 @@ None.
 
 | title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
 |---|---|---|---|---|---|---|
-| Dr. Seuss' The Grinch | 0.46 / 0.47 | 0.30 | 0.47 | no | 4 | 7.2 |
-| Give Me Some Sugah | 0.35 / 0.36 | 0.23 | 0.36 | no | 1 | 7.2 |
-| Raising The Cannons: Season 1 | 0.20 / 0.22 | 0.14 | 0.24 | no | 164 | 7.2 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.13 | 0.08 | 0.19 | no | 166 | 7.2 |
-| WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.2 |
-| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 7.2 |
-| The Hunting Wives: Season 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2658 | 7.2 |
-| Raw: 2026 - December 14, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.2 |
-| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 7.2 |
-| Ms. Rachel: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.2 |
-| Eastbound & Down: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2659 | 7.2 |
-| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 7.2 |
-| Bad Day | 0.01 / 0.03 | 0.01 | 0.12 | no | 2484 | 7.2 |
-| A Deadly Affair: The Pamela Smart Story | 0.01 / 0.03 | 0.01 | 0.12 | no | 2401 | 7.2 |
-| The Super Mario Galaxy Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2558 | 7.2 |
-| The Peanuts Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.2 |
-| Proxies | 0.01 / 0.02 | 0.01 | 0.11 | no | 2558 | 7.2 |
-| In a Holidaze | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.2 |
-| Gifted | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.2 |
-| All the Money in the World | 0.01 / 0.02 | 0.01 | 0.11 | no | 2553 | 7.2 |
+| Dr. Seuss' The Grinch | 0.46 / 0.47 | 0.30 | 0.47 | no | 4 | 7.3 |
+| Give Me Some Sugah | 0.35 / 0.36 | 0.23 | 0.36 | no | 4 | 7.3 |
+| Raising The Cannons: Season 1 | 0.21 / 0.22 | 0.14 | 0.24 | no | 164 | 7.3 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.11 / 0.13 | 0.08 | 0.18 | no | 103 | 7.3 |
+| WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.3 |
+| Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 7.3 |
+| The Hunting Wives: Season 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2658 | 7.3 |
+| Raw: 2026 - December 14, 2026 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.3 |
+| Pride and Prejudice: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 7.3 |
+| Ms. Rachel: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 7.3 |
+| Eastbound & Down: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2659 | 7.3 |
+| Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 7.3 |
+| Bad Day | 0.01 / 0.03 | 0.01 | 0.12 | no | 2484 | 7.3 |
+| A Deadly Affair: The Pamela Smart Story | 0.01 / 0.03 | 0.01 | 0.12 | no | 2401 | 7.3 |
+| The Super Mario Galaxy Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2558 | 7.3 |
+| The Peanuts Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.3 |
+| Proxies | 0.01 / 0.02 | 0.01 | 0.11 | no | 2558 | 7.3 |
+| In a Holidaze | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.3 |
+| Gifted | 0.01 / 0.02 | 0.01 | 0.11 | no | 2552 | 7.3 |
+| All the Money in the World | 0.01 / 0.02 | 0.01 | 0.11 | no | 2553 | 7.3 |
