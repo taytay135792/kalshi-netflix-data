@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-23 13:21 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 13:31 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -19,7 +19,7 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.2 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-20: feed 27, Kalshi 27; 2026-12-21: feed 8, Kalshi 8; 2026-12-22: feed 32, Kalshi 32)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 115 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
@@ -31,9 +31,9 @@ None.
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 67 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 160+ | 67 | 0.084 | - | 0.084 | 0.01 | 0.16 | 0.1/0.13 |  |
-| 80-99 | 67 | 0.119 | 0.23 | 0.175 | 0.10 | 0.25 | 0.23/0.27 |  |
+| 160+ | 67 | 0.080 | - | 0.080 | 0.01 | 0.16 | 0.1/0.13 |  |
+| 80-99 | 67 | 0.122 | 0.23 | 0.176 | 0.10 | 0.25 | 0.23/0.27 |  |
 | 60-79 | 67 | 0.003 | 0.01 | 0.006 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 140-159 | 67 | 0.158 | 0.13 | 0.144 | 0.07 | 0.22 | 0.11/0.13 |  |
-| 120-139 | 67 | 0.304 | 0.21 | 0.257 | 0.18 | 0.33 | 0.18/0.21 |  |
-| 100-119 | 67 | 0.332 | 0.33 | 0.331 | 0.26 | 0.41 | 0.32/0.33 |  |
+| 140-159 | 67 | 0.155 | 0.13 | 0.143 | 0.07 | 0.22 | 0.11/0.13 |  |
+| 120-139 | 67 | 0.303 | 0.21 | 0.257 | 0.18 | 0.33 | 0.18/0.21 |  |
+| 100-119 | 67 | 0.336 | 0.33 | 0.333 | 0.26 | 0.41 | 0.32/0.33 |  |
