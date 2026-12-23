@@ -36,7 +36,7 @@ None.
 | title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
 |---|---|---|---|---|---|---|
 | Raising The Cannons: Season 1 | 0.34 / 0.39 | 0.24 | 0.35 | yes | 0 | 22.9 |
-| Give Me Some Sugah | 0.28 / 0.29 | 0.19 | 0.29 | yes | 0 | 22.9 |
+| Give Me Some Sugah | 0.28 / 0.43 | 0.23 | 0.34 | yes | 0 | 22.9 |
 | Dr. Seuss' The Grinch | 0.27 / 0.29 | 0.18 | 0.29 | no | 0 | 22.9 |
 | The Murder of JonBenét Ramsey: Limited Series | 0.09 / 0.10 | 0.06 | 0.17 | no | 2510 | 22.9 |
 | WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 22.9 |
@@ -47,11 +47,11 @@ None.
 | Ms. Rachel: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 22.9 |
 | Eastbound & Down: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2659 | 22.9 |
 | Danny Go!: Season 3 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 22.9 |
-| A Deadly Affair: The Pamela Smart Story | 0.01 / 0.03 | 0.01 | 0.12 | no | 2000 | 22.9 |
-| The Super Mario Galaxy Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 8158 | 22.9 |
-| The Peanuts Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 8151 | 22.9 |
-| Proxies | 0.00 / 0.01 | 0.01 | 0.11 | no | 8158 | 22.9 |
-| In a Holidaze | 0.00 / 0.01 | 0.01 | 0.11 | no | 8152 | 22.9 |
-| Gifted | 0.00 / 0.01 | 0.01 | 0.11 | no | 8151 | 22.9 |
-| Bad Day | 0.00 / 0.01 | 0.01 | 0.11 | no | 7407 | 22.9 |
-| All the Money in the World | 0.00 / 0.01 | 0.01 | 0.11 | no | 8153 | 22.9 |
+| A Deadly Affair: The Pamela Smart Story | 0.01 / 0.03 | 0.01 | 0.12 | no | 2035 | 22.9 |
+| The Super Mario Galaxy Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 8198 | 22.9 |
+| The Peanuts Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 8191 | 22.9 |
+| Proxies | 0.00 / 0.01 | 0.01 | 0.11 | no | 8198 | 22.9 |
+| In a Holidaze | 0.00 / 0.01 | 0.01 | 0.11 | no | 8192 | 22.9 |
+| Gifted | 0.00 / 0.01 | 0.01 | 0.11 | no | 8191 | 22.9 |
+| Bad Day | 0.00 / 0.01 | 0.01 | 0.11 | no | 7447 | 22.9 |
+| All the Money in the World | 0.00 / 0.01 | 0.01 | 0.11 | no | 8193 | 22.9 |
