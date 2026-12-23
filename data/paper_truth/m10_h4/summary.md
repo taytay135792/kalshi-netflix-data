@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-23 00:21 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 00:31 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -19,7 +19,7 @@ None.
 
 ## Health
 
-- Feed: last good poll 0.1 min ago (ok)
+- Feed: last good poll 0.0 min ago (ok)
 - Count check vs Kalshi daily settlements: feed count off on 2026-12-19 (feed 10, Kalshi 12) (2026-12-19: feed 10, Kalshi 12; 2026-12-20: feed 27, Kalshi 27; 2026-12-21: feed 8, Kalshi 8)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 86 posts: median 1.8 min, 90th pct 2.9 min, max 11.5 min
@@ -33,7 +33,7 @@ None.
 | <60 | 38 | 0.046 | 0.07 | 0.058 | - | - | 0.06/0.07 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 160+ | 38 | 0.001 | 0.06 | 0.030 | - | - | 0.05/0.06 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 80-99 | 38 | 0.390 | 0.29 | 0.340 | - | - | 0.28/0.29 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 60-79 | 38 | 0.373 | - | 0.373 | - | - | 0.32/0.33 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 60-79 | 38 | 0.374 | - | 0.374 | - | - | 0.32/0.33 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 140-159 | 38 | 0.005 | 0.06 | 0.033 | - | - | 0.05/0.06 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
 | 120-139 | 38 | 0.034 | - | 0.034 | - | - | 0.1/0.11 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
-| 100-119 | 38 | 0.151 | 0.19 | 0.171 | - | - | 0.19/0.2 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
+| 100-119 | 38 | 0.151 | 0.19 | 0.170 | - | - | 0.19/0.2 | feed count off on 2026-12-19 (feed 10, Kalshi 12) |
