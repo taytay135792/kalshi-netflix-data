@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-23 22:04 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-23 22:14 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -20,5 +20,5 @@ Open fills (unsettled): 7
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| Raising The Cannons: Season 1 | 0.34 / 0.39 | 0.26 | 0.39 | 26.0 |
-| Dr. Seuss' The Grinch | 0.29 / 0.40 | 0.16 | 0.37 | 26.0 |
+| Raising The Cannons: Season 1 | 0.34 / 0.39 | 0.27 | 0.39 | 26.2 |
+| Dr. Seuss' The Grinch | 0.29 / 0.40 | 0.16 | 0.37 | 26.2 |
