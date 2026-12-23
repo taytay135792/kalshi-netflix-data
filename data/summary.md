@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-23 02:20 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 02:21 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -37,7 +37,7 @@ None.
 | Dr. Seuss' The Grinch | 0.46 / 0.47 | 0.30 | 0.47 | no | 1 | 6.3 |
 | Give Me Some Sugah | 0.36 / 0.38 | 0.24 | 0.37 | yes | 0 | 6.3 |
 | Raising The Cannons: Season 1 | 0.23 / 0.24 | 0.15 | 0.26 | no | 117 | 6.3 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.29 | 0.13 | 0.24 | no | 101 | 6.3 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.12 / 0.13 | 0.08 | 0.19 | no | 101 | 6.3 |
 | WWE Raw: John Cena Classic: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2654 | 6.3 |
 | Trinity: Season 1 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2656 | 6.3 |
 | The Hunting Wives: Season 2 | 0.01 / 0.03 | 0.01 | 0.12 | no | 2658 | 6.3 |
