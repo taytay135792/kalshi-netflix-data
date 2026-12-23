@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-23 14:33 UTC. Paper only: nothing is traded._
+_Updated 2026-12-23 14:43 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -35,5 +35,5 @@ None.
 | 80-99 | 68 | 0.140 | 0.23 | 0.185 | - | - | 0.23/0.27 | 1 new post(s) in the last 30 min |
 | 60-79 | 68 | 0.003 | 0.01 | 0.006 | - | - | 0.01/0.02 | 1 new post(s) in the last 30 min |
 | 140-159 | 68 | 0.134 | 0.13 | 0.132 | - | - | 0.11/0.13 | 1 new post(s) in the last 30 min |
-| 120-139 | 68 | 0.299 | 0.21 | 0.254 | - | - | 0.18/0.21 | 1 new post(s) in the last 30 min |
-| 100-119 | 68 | 0.368 | 0.33 | 0.349 | - | - | 0.32/0.34 | 1 new post(s) in the last 30 min |
+| 120-139 | 68 | 0.299 | 0.21 | 0.254 | - | - | 0.18/0.2 | 1 new post(s) in the last 30 min |
+| 100-119 | 68 | 0.369 | 0.33 | 0.349 | - | - | 0.32/0.33 | 1 new post(s) in the last 30 min |
