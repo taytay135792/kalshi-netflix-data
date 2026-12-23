@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-23 16:03 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-23 16:13 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -14,10 +14,10 @@ Backtest (Dec 12): train $1,292 vs original $1,055; test $1,222 vs original $991
 | KXNETFLIXRANKSHOWRUNNERUP-26DEC21 | Raising The Cannons: Season 1 | 17 | 50 | $8.37 | $10.35 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC21 | Give Me Some Sugah | 21 | 72 | $-10.94 | $4.44 |
 
-Open fills (unsettled): 3
+Open fills (unsettled): 4
 
 ## Offers posted this run
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| Dr. Seuss' The Grinch | 0.33 / 0.36 | 0.17 | 0.37 | 20.0 |
+| Dr. Seuss' The Grinch | 0.32 / 0.42 | 0.17 | 0.39 | 20.2 |
