@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-24 05:55 UTC. Paper only: nothing is traded._
+_Updated 2026-12-24 05:56 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -39,5 +39,5 @@ Open weeks marked to fair: $-0.51
 | 80-99 | 73 | 0.274 | 0.31 | 0.292 | 0.22 | - | 0.27/0.31 |  |
 | 60-79 | 73 | 0.005 | 0.02 | 0.013 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 140-159 | 73 | 0.068 | 0.1 | 0.084 | 0.01 | 0.16 | 0.1/0.11 |  |
-| 120-139 | 73 | 0.211 | 0.21 | 0.210 | 0.14 | 0.29 | 0.21/0.23 |  |
+| 120-139 | 73 | 0.210 | 0.21 | 0.210 | 0.14 | 0.29 | 0.21/0.23 |  |
 | 100-119 | 73 | 0.419 | 0.35 | 0.385 | 0.31 | 0.46 | 0.35/0.36 |  |
