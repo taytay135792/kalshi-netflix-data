@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-24 15:06 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-24 15:16 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -20,5 +20,5 @@ Open fills (unsettled): 27
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| The Further Mis-Adventures of Cliff Booth | 0.70 / 0.71 | 0.45 | 0.73 | 43.1 |
-| Emily in Paris: Season 6 | 0.57 / 0.58 | 0.27 | 0.60 | 43.1 |
+| The Further Mis-Adventures of Cliff Booth | 0.70 / 0.71 | 0.45 | 0.73 | 43.3 |
+| Emily in Paris: Season 6 | 0.57 / 0.58 | 0.27 | 0.60 | 43.3 |
