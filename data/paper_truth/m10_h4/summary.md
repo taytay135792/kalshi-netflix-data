@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-24 14:16 UTC. Paper only: nothing is traded._
+_Updated 2026-12-24 14:26 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -17,14 +17,14 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.3036 |
-| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0354 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.3068 |
+| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0352 |
 
-Open weeks marked to fair: $0.03
+Open weeks marked to fair: $-0.05
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-21: feed 8, Kalshi 8; 2026-12-22: feed 32, Kalshi 32; 2026-12-23: feed 6, Kalshi 6)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 122 posts: median 1.9 min, 90th pct 2.8 min, max 11.5 min
@@ -36,9 +36,9 @@ Open weeks marked to fair: $0.03
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 74 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 160+ | 74 | 0.011 | 0.06 | 0.035 | - | 0.11 | 0.06/0.07 |  |
-| 80-99 | 74 | 0.304 | - | 0.304 | 0.23 | - | 0.34/0.36 |  |
+| 160+ | 74 | 0.010 | 0.06 | 0.035 | - | 0.11 | 0.06/0.07 |  |
+| 80-99 | 74 | 0.307 | - | 0.307 | 0.23 | - | 0.34/0.36 |  |
 | 60-79 | 74 | 0.004 | 0.02 | 0.012 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 140-159 | 74 | 0.048 | - | 0.048 | - | 0.12 | 0.08/0.09 |  |
-| 120-139 | 74 | 0.189 | - | 0.189 | 0.11 | 0.26 | 0.18/0.19 |  |
+| 140-159 | 74 | 0.046 | - | 0.046 | - | 0.12 | 0.08/0.09 |  |
+| 120-139 | 74 | 0.187 | - | 0.187 | 0.11 | 0.26 | 0.18/0.19 |  |
 | 100-119 | 74 | 0.445 | - | 0.445 | 0.35 | 0.52 | 0.34/0.36 |  |
