@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-24 06:05 UTC. Paper only: nothing is traded._
+_Updated 2026-12-24 06:15 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -17,14 +17,14 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.2583 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.2587 |
 
-Open weeks marked to fair: $-0.31
+Open weeks marked to fair: $-0.32
 
 ## Health
 
 - Feed: last good poll 0.0 min ago (ok)
-- Count check vs Kalshi daily settlements: ok (2026-12-20: feed 27, Kalshi 27; 2026-12-21: feed 8, Kalshi 8; 2026-12-22: feed 32, Kalshi 32)
+- Count check vs Kalshi daily settlements: ok (2026-12-21: feed 8, Kalshi 8; 2026-12-22: feed 32, Kalshi 32; 2026-12-23: feed 6, Kalshi 6)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 121 posts: median 1.8 min, 90th pct 2.8 min, max 11.5 min
 - Feed delay (10-minute poller): 121 posts: median 6.0 min, 90th pct 10.3 min, max 18.3 min
@@ -35,9 +35,9 @@ Open weeks marked to fair: $-0.31
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 73 | 0.000 | 0.01 | 0.005 | - | - | /0.01 | fair outside 3-97% |
-| 160+ | 73 | 0.046 | 0.07 | 0.058 | - | 0.13 | 0.07/0.08 |  |
-| 80-99 | 73 | 0.207 | 0.31 | 0.258 | 0.18 | - | 0.27/0.31 |  |
+| 160+ | 73 | 0.045 | 0.07 | 0.058 | - | 0.13 | 0.07/0.08 |  |
+| 80-99 | 73 | 0.207 | 0.31 | 0.259 | 0.18 | - | 0.27/0.31 |  |
 | 60-79 | 73 | 0.003 | 0.02 | 0.012 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 140-159 | 73 | 0.101 | 0.1 | 0.100 | 0.03 | 0.18 | 0.1/0.11 |  |
-| 120-139 | 73 | 0.250 | 0.21 | 0.230 | 0.15 | 0.30 | 0.21/0.23 |  |
+| 140-159 | 73 | 0.100 | 0.1 | 0.100 | 0.03 | 0.18 | 0.1/0.11 |  |
+| 120-139 | 73 | 0.249 | 0.21 | 0.230 | 0.15 | 0.30 | 0.21/0.23 |  |
 | 100-119 | 73 | 0.394 | - | 0.394 | 0.32 | 0.47 | 0.35/0.36 |  |
