@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-24 01:34 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-24 01:44 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -14,13 +14,13 @@ Backtest (Dec 12): train $1,292 vs original $1,055; test $1,222 vs original $991
 | KXNETFLIXRANKSHOWRUNNERUP-26DEC21 | Raising The Cannons: Season 1 | 17 | 50 | $8.37 | $10.35 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC21 | Give Me Some Sugah | 21 | 72 | $-10.94 | $4.44 |
 
-Open fills (unsettled): 17
+Open fills (unsettled): 18
 
 ## Offers posted this run
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| Emily in Paris: Season 6 | 0.51 / 0.60 | 0.32 | 0.58 | 29.6 |
-| The Further Mis-Adventures of Cliff Booth | 0.33 / 0.51 | 0.39 | 0.44 | 29.6 |
-| Dr. Seuss' The Grinch | 0.36 / 0.41 | 0.29 | 0.41 | 29.6 |
-| Give Me Some Sugah | 0.15 / 0.22 | 0.14 | 0.21 | 29.6 |
+| Emily in Paris: Season 6 | 0.51 / 0.58 | 0.29 | 0.57 | 29.7 |
+| The Further Mis-Adventures of Cliff Booth | 0.40 / 0.44 | 0.39 | 0.44 | 29.7 |
+| Dr. Seuss' The Grinch | 0.36 / 0.41 | 0.29 | 0.41 | 29.7 |
+| Give Me Some Sugah | 0.15 / 0.22 | 0.14 | 0.21 | 29.7 |
