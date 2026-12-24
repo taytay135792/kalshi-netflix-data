@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-24 01:14 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-24 01:24 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -20,7 +20,7 @@ Open fills (unsettled): 10
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| Emily in Paris: Season 6 | 0.53 / 0.55 | 0.31 | 0.56 | 29.2 |
-| The Further Mis-Adventures of Cliff Booth | 0.32 / 0.51 | 0.39 | 0.44 | 29.2 |
-| Dr. Seuss' The Grinch | 0.32 / 0.38 | 0.29 | 0.37 | 29.2 |
-| Give Me Some Sugah | 0.21 / 0.24 | 0.14 | 0.25 | 29.2 |
+| Emily in Paris: Season 6 | 0.50 / 0.53 | 0.30 | 0.54 | 29.4 |
+| The Further Mis-Adventures of Cliff Booth | 0.32 / 0.52 | 0.39 | 0.44 | 29.4 |
+| Dr. Seuss' The Grinch | 0.36 / 0.41 | 0.29 | 0.41 | 29.4 |
+| Give Me Some Sugah | 0.12 / 0.24 | 0.14 | 0.20 | 29.4 |
