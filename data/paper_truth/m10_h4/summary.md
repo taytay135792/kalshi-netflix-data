@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-25 16:49 UTC. Paper only: nothing is traded._
+_Updated 2026-12-25 16:59 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -17,15 +17,15 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.3029 |
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.6107 |
+| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.302 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.6121 |
 | KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0052 |
 
-Open weeks marked to fair: $-7.60
+Open weeks marked to fair: $-7.64
 
 ## Health
 
-- Feed: last good poll 0.1 min ago (ok)
+- Feed: last good poll 0.0 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-22: feed 32, Kalshi 32; 2026-12-23: feed 6, Kalshi 6; 2026-12-24: feed 2, Kalshi 2)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 126 posts: median 1.9 min, 90th pct 2.8 min, max 11.5 min
@@ -38,8 +38,8 @@ Open weeks marked to fair: $-7.60
 |---|---|---|---|---|---|---|---|---|
 | <60 | 78 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 160+ | 78 | 0.000 | 0.01 | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 80-99 | 78 | 0.661 | 0.56 | 0.611 | 0.54 | - | 0.52/0.56 |  |
+| 80-99 | 78 | 0.664 | 0.56 | 0.612 | 0.54 | - | 0.52/0.56 |  |
 | 60-79 | 78 | 0.009 | 0.01 | 0.010 | - | - | 0.01/0.02 | fair outside 3-97% |
 | 140-159 | 78 | 0.004 | 0.04 | 0.022 | - | - | 0.04/0.05 | fair outside 3-97% |
-| 120-139 | 78 | 0.039 | 0.09 | 0.065 | - | 0.14 | 0.09/0.1 |  |
-| 100-119 | 78 | 0.286 | 0.32 | 0.303 | 0.23 | 0.38 | 0.32/0.35 |  |
+| 120-139 | 78 | 0.038 | 0.09 | 0.064 | - | 0.14 | 0.09/0.1 |  |
+| 100-119 | 78 | 0.284 | 0.32 | 0.302 | 0.23 | 0.38 | 0.32/0.35 |  |
