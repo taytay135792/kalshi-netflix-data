@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-26 13:02 UTC. Paper only: nothing is traded._
+_Updated 2026-12-26 13:12 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -17,15 +17,15 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.2271 |
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.6964 |
-| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0016 |
+| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.2223 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.7005 |
+| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0014 |
 
-Open weeks marked to fair: $-10.63
+Open weeks marked to fair: $-10.75
 
 ## Health
 
-- Feed: last good poll 0.1 min ago (ok)
+- Feed: last good poll 0.0 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-23: feed 6, Kalshi 6; 2026-12-24: feed 2, Kalshi 2; 2026-12-25: feed 10, Kalshi 10)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 133 posts: median 1.9 min, 90th pct 2.8 min, max 11.5 min
@@ -37,9 +37,9 @@ Open weeks marked to fair: $-10.63
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 160+ | 85 | 0.002 | - | 0.002 | - | - | /0.01 | fair outside 3-97% |
-| 80-99 | 85 | 0.723 | 0.67 | 0.696 | 0.62 | - | 0.66/0.68 |  |
+| 160+ | 85 | 0.001 | - | 0.001 | - | - | /0.01 | fair outside 3-97% |
+| 80-99 | 85 | 0.731 | 0.67 | 0.701 | 0.63 | - | 0.66/0.68 |  |
 | 60-79 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 140-159 | 85 | 0.007 | - | 0.007 | - | - | /0.01 | fair outside 3-97% |
-| 120-139 | 85 | 0.041 | 0.05 | 0.045 | - | - | 0.04/0.06 | late in week: reduce only |
-| 100-119 | 85 | 0.227 | - | 0.227 | - | 0.30 | 0.25/0.26 |  |
+| 120-139 | 85 | 0.039 | 0.05 | 0.044 | - | - | 0.04/0.06 | late in week: reduce only |
+| 100-119 | 85 | 0.222 | - | 0.222 | - | 0.30 | 0.25/0.26 |  |
