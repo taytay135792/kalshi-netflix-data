@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-26 06:11 UTC. Paper only: nothing is traded._
+_Updated 2026-12-26 06:21 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -17,15 +17,15 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.2652 |
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.6737 |
-| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0047 |
+| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.2649 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.6745 |
+| KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0046 |
 
-Open weeks marked to fair: $-9.90
+Open weeks marked to fair: $-9.92
 
 ## Health
 
-- Feed: last good poll 0.1 min ago (ok)
+- Feed: last good poll 0.0 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-23: feed 6, Kalshi 6; 2026-12-24: feed 2, Kalshi 2; 2026-12-25: feed 10, Kalshi 10)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 133 posts: median 1.9 min, 90th pct 2.8 min, max 11.5 min
@@ -38,8 +38,8 @@ Open weeks marked to fair: $-9.90
 |---|---|---|---|---|---|---|---|---|
 | <60 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 160+ | 85 | 0.005 | - | 0.005 | - | - | /0.01 | fair outside 3-97% |
-| 80-99 | 85 | 0.657 | 0.69 | 0.674 | 0.60 | - | 0.67/0.68 |  |
+| 80-99 | 85 | 0.659 | 0.69 | 0.674 | 0.60 | - | 0.67/0.69 |  |
 | 60-79 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 140-159 | 85 | 0.015 | 0.01 | 0.013 | - | - | /0.01 | fair outside 3-97% |
+| 140-159 | 85 | 0.015 | 0.01 | 0.012 | - | - | /0.01 | fair outside 3-97% |
 | 120-139 | 85 | 0.062 | 0.05 | 0.056 | - | - | 0.05/0.07 | late in week: reduce only |
-| 100-119 | 85 | 0.260 | 0.27 | 0.265 | - | 0.34 | 0.24/0.27 |  |
+| 100-119 | 85 | 0.260 | 0.27 | 0.265 | - | 0.34 | 0.26/0.28 |  |
