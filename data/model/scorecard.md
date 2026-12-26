@@ -1,6 +1,6 @@
 # Netflix model - forward scorecard
 
-_Updated 2026-12-26 16:12 UTC. Shadow pricing only._
+_Updated 2026-12-26 16:22 UTC. Shadow pricing only._
 
 Settled events scored: 2. Mean log loss (lower is better): model 1.101, market at ~24h 1.284
 
