@@ -17,11 +17,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.1803 |
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.7324 |
+| KXTRUTHSOCIAL-26DEC26-B109 | +5 | 0.1799 |
+| KXTRUTHSOCIAL-26DEC26-B89 | -25 | 0.7328 |
 | KXTRUTHSOCIAL-26DEC26-T160 | -10 | 0.0004 |
 
-Open weeks marked to fair: $-11.21
+Open weeks marked to fair: $-11.22
 
 ## Health
 
@@ -38,8 +38,8 @@ Open weeks marked to fair: $-11.21
 |---|---|---|---|---|---|---|---|---|
 | <60 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 160+ | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 80-99 | 85 | 0.795 | 0.67 | 0.732 | 0.66 | - | 0.66/0.68 |  |
+| 80-99 | 85 | 0.795 | 0.67 | 0.733 | 0.66 | - | 0.66/0.68 |  |
 | 60-79 | 85 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 140-159 | 85 | 0.003 | - | 0.003 | - | - | /0.01 | fair outside 3-97% |
 | 120-139 | 85 | 0.022 | 0.05 | 0.036 | - | - | 0.04/0.06 | late in week: reduce only |
-| 100-119 | 85 | 0.180 | - | 0.180 | - | 0.26 | 0.25/0.27 |  |
+| 100-119 | 85 | 0.180 | - | 0.180 | - | 0.26 | 0.25/0.26 |  |
