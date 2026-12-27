@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-27 18:39 UTC. Paper only: nothing is traded._
+_Updated 2026-12-27 18:49 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,11 +18,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.1492 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.1539 |
 | KXTRUTHSOCIAL-27JAN02-B89 | +1 | 0.2543 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -3 | 0.2139 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -3 | 0.2143 |
 
-Open weeks marked to fair: $0.63
+Open weeks marked to fair: $0.65
 
 ## Health
 
@@ -38,9 +38,9 @@ Open weeks marked to fair: $0.63
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
 | <60 | 2 | 0.108 | 0.32 | 0.214 | - | - | 0.32/0.33 | 1 new post(s) in the last 30 min |
-| 160+ | 2 | 0.012 | 0.05 | 0.031 | - | - | 0.05/0.06 | 1 new post(s) in the last 30 min |
+| 160+ | 2 | 0.011 | 0.05 | 0.031 | - | - | 0.05/0.06 | 1 new post(s) in the last 30 min |
 | 80-99 | 2 | 0.299 | 0.21 | 0.254 | - | - | 0.21/0.23 | 1 new post(s) in the last 30 min |
 | 60-79 | 2 | 0.262 | 0.27 | 0.266 | - | - | 0.27/0.29 | 1 new post(s) in the last 30 min |
-| 140-159 | 2 | 0.032 | 0.04 | 0.036 | - | - | 0.04/0.05 | 1 new post(s) in the last 30 min |
-| 120-139 | 2 | 0.091 | 0.05 | 0.070 | - | - | 0.05/0.06 | 1 new post(s) in the last 30 min |
-| 100-119 | 2 | 0.198 | 0.1 | 0.149 | - | - | 0.09/0.11 | 1 new post(s) in the last 30 min |
+| 140-159 | 2 | 0.031 | 0.05 | 0.041 | - | - | 0.04/0.05 | 1 new post(s) in the last 30 min |
+| 120-139 | 2 | 0.090 | 0.05 | 0.070 | - | - | 0.05/0.07 | 1 new post(s) in the last 30 min |
+| 100-119 | 2 | 0.198 | 0.11 | 0.154 | - | - | 0.09/0.11 | 1 new post(s) in the last 30 min |
