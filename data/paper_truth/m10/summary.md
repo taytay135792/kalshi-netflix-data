@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-27 21:41 UTC. Paper only: nothing is traded._
+_Updated 2026-12-27 21:51 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,11 +18,11 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.1604 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.1598 |
 | KXTRUTHSOCIAL-27JAN02-B89 | +11 | 0.2595 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -23 | 0.2133 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -23 | 0.214 |
 
-Open weeks marked to fair: $3.40
+Open weeks marked to fair: $3.38
 
 ## Health
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $3.40
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 6 | 0.086 | 0.34 | 0.213 | - | - | 0.32/0.34 | 2 new post(s) in the last 30 min |
+| <60 | 6 | 0.088 | 0.34 | 0.214 | - | - | 0.33/0.35 | 2 new post(s) in the last 30 min |
 | 160+ | 6 | 0.012 | 0.05 | 0.031 | - | - | 0.05/0.06 | 2 new post(s) in the last 30 min |
-| 80-99 | 6 | 0.309 | 0.21 | 0.260 | - | - | 0.18/0.21 | 2 new post(s) in the last 30 min |
-| 60-79 | 6 | 0.252 | 0.27 | 0.261 | - | - | 0.27/0.3 | 2 new post(s) in the last 30 min |
-| 140-159 | 6 | 0.033 | 0.04 | 0.037 | - | - | 0.04/0.05 | 2 new post(s) in the last 30 min |
-| 120-139 | 6 | 0.097 | 0.07 | 0.083 | - | - | 0.05/0.06 | 2 new post(s) in the last 30 min |
-| 100-119 | 6 | 0.211 | 0.11 | 0.160 | - | - | 0.09/0.14 | 2 new post(s) in the last 30 min |
+| 80-99 | 6 | 0.309 | 0.21 | 0.260 | - | - | 0.18/0.2 | 2 new post(s) in the last 30 min |
+| 60-79 | 6 | 0.254 | 0.27 | 0.262 | - | - | 0.27/0.29 | 2 new post(s) in the last 30 min |
+| 140-159 | 6 | 0.033 | 0.04 | 0.036 | - | - | 0.04/0.05 | 2 new post(s) in the last 30 min |
+| 120-139 | 6 | 0.095 | 0.07 | 0.083 | - | - | 0.05/0.06 | 2 new post(s) in the last 30 min |
+| 100-119 | 6 | 0.209 | 0.11 | 0.160 | - | - | 0.11/0.14 | 2 new post(s) in the last 30 min |
