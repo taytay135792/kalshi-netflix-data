@@ -1,27 +1,22 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2026-12-27 15:00 UTC. Paper only: nothing is traded._
+_Updated 2026-12-27 15:10 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
 ## Settled weeks
 
-**1 weeks, 179 contracts, P&L $-21.08 (-11.8c per contract), round trips 79%**
+**2 weeks, 219 contracts, P&L $-40.42 (-18.5c per contract), round trips 64%**
 Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9 a week, 67% of weeks profitable, ~57% round trips. Expect live results to come in lower.
 
 | week | result | fills | contracts | round trips | P&L |
 |---|---|---|---|---|---|
+| KXTRUTHSOCIAL-26DEC26 | 80-99 | 8 | 40 | 0.0 | $-19.34 |
 | KXTRUTHSOCIAL-26DEC19 | <60 | 45 | 179 | 0.787 | $-21.08 |
 
 ## Open positions (marked at current fair value)
 
-| range | position | fair now |
-|---|---|---|
-| KXTRUTHSOCIAL-26DEC26-B109 | +5 | ? |
-| KXTRUTHSOCIAL-26DEC26-B89 | -25 | ? |
-| KXTRUTHSOCIAL-26DEC26-T160 | -10 | ? |
-
-Open weeks marked to fair: $5.66
+None.
 
 ## Health
 
@@ -36,10 +31,10 @@ Open weeks marked to fair: $5.66
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 0 | 0.115 | - | 0.115 | 0.04 | 0.29 | 0.28/0.33 |  |
-| 160+ | 0 | 0.013 | - | 0.013 | - | - | 0.06/0.12 | fair outside 3-97% |
-| 80-99 | 0 | 0.292 | - | 0.292 | 0.22 | 0.37 | 0.11/0.24 |  |
-| 60-79 | 0 | 0.259 | - | 0.259 | 0.18 | 0.33 | 0.16/0.26 |  |
+| <60 | 0 | 0.116 | - | 0.116 | 0.04 | 0.33 | 0.32/0.33 |  |
+| 160+ | 0 | 0.013 | 0.08 | 0.046 | - | 0.12 | 0.06/0.12 |  |
+| 80-99 | 0 | 0.292 | - | 0.292 | 0.19 | 0.37 | 0.12/0.2 |  |
+| 60-79 | 0 | 0.260 | - | 0.260 | 0.19 | 0.34 | 0.18/0.24 |  |
 | 140-159 | 0 | 0.033 | - | 0.033 | - | 0.11 | 0.05/0.06 |  |
-| 120-139 | 0 | 0.092 | - | 0.092 | 0.02 | 0.17 | 0.05/0.16 |  |
-| 100-119 | 0 | 0.196 | - | 0.196 | 0.12 | 0.27 | 0.06/0.21 |  |
+| 120-139 | 0 | 0.091 | - | 0.091 | 0.02 | 0.17 | 0.05/0.15 |  |
+| 100-119 | 0 | 0.195 | - | 0.195 | 0.12 | 0.27 | 0.06/0.21 |  |
