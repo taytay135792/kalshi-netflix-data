@@ -6,7 +6,7 @@
   "KXTRUTHSOCIAL-26DEC26": 35.0
  },
  "count_check": {
-  "checked_at": "2026-12-27T12:53:08.094498+00:00",
+  "checked_at": "2026-12-27T13:55:08.114280+00:00",
   "detail": "2026-12-24: feed 2, Kalshi 2; 2026-12-25: feed 10, Kalshi 10; 2026-12-26: feed 1, Kalshi 1",
   "problem": ""
  },
@@ -26,7 +26,7 @@
   "feed_problem": "",
   "posts_last_30min": 0
  },
- "last_run": "2026-12-27T13:49:07.563675+00:00",
+ "last_run": "2026-12-27T13:59:07.564153+00:00",
  "last_trade": {
   "KXTRUTHSOCIAL-26DEC19-B109": {
    "cursor_ts": "2026-12-19T21:50:46.095083Z",
