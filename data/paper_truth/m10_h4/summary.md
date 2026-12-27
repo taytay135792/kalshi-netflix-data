@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-27 19:51 UTC. Paper only: nothing is traded._
+_Updated 2026-12-27 20:01 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,9 +18,9 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-T60 | +7 | 0.3614 |
+| KXTRUTHSOCIAL-27JAN02-T60 | +7 | 0.3576 |
 
-Open weeks marked to fair: $0.25
+Open weeks marked to fair: $0.22
 
 ## Health
 
@@ -35,10 +35,10 @@ Open weeks marked to fair: $0.25
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 4 | 0.393 | 0.33 | 0.361 | - | - | 0.32/0.33 | 2 new post(s) in the last 30 min |
+| <60 | 4 | 0.395 | 0.32 | 0.358 | - | - | 0.31/0.33 | 2 new post(s) in the last 30 min |
 | 160+ | 4 | 0.000 | 0.05 | 0.025 | - | - | 0.05/0.06 | 2 new post(s) in the last 30 min |
-| 80-99 | 4 | 0.173 | 0.21 | 0.192 | - | - | 0.2/0.21 | 2 new post(s) in the last 30 min |
-| 60-79 | 4 | 0.382 | 0.3 | 0.341 | - | - | 0.28/0.3 | 2 new post(s) in the last 30 min |
+| 80-99 | 4 | 0.172 | 0.21 | 0.191 | - | - | 0.18/0.21 | 2 new post(s) in the last 30 min |
+| 60-79 | 4 | 0.381 | 0.3 | 0.341 | - | - | 0.28/0.31 | 2 new post(s) in the last 30 min |
 | 140-159 | 4 | 0.001 | 0.04 | 0.021 | - | - | 0.04/0.05 | 2 new post(s) in the last 30 min |
-| 120-139 | 4 | 0.007 | 0.05 | 0.029 | - | - | 0.05/0.06 | 2 new post(s) in the last 30 min |
-| 100-119 | 4 | 0.044 | 0.1 | 0.072 | - | - | 0.09/0.11 | 2 new post(s) in the last 30 min |
+| 120-139 | 4 | 0.007 | 0.07 | 0.039 | - | - | 0.05/0.07 | 2 new post(s) in the last 30 min |
+| 100-119 | 4 | 0.043 | 0.1 | 0.072 | - | - | 0.09/0.11 | 2 new post(s) in the last 30 min |
