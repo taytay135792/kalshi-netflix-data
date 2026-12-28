@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-28 15:51 UTC. Paper only: nothing is traded._
+_Updated 2026-12-28 16:01 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.2145 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -12 | 0.2323 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +1 | 0.2787 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0807 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.2141 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -12 | 0.2482 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +1 | 0.2792 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0809 |
 
-Open weeks marked to fair: $5.62
+Open weeks marked to fair: $5.42
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $5.62
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 22 | 0.031 | 0.13 | 0.081 | 0.01 | - | 0.08/0.13 |  |
+| <60 | 22 | 0.032 | 0.13 | 0.081 | 0.01 | - | 0.07/0.13 |  |
 | 160+ | 22 | 0.016 | 0.08 | 0.048 | - | 0.12 | 0.06/0.08 |  |
-| 80-99 | 22 | 0.327 | 0.23 | 0.279 | 0.20 | 0.35 | 0.23/0.24 |  |
-| 60-79 | 22 | 0.195 | 0.27 | 0.232 | 0.16 | 0.31 | 0.27/0.29 |  |
-| 140-159 | 22 | 0.045 | 0.04 | 0.042 | - | 0.12 | 0.04/0.05 |  |
-| 120-139 | 22 | 0.127 | 0.08 | 0.103 | 0.03 | 0.18 | 0.08/0.09 |  |
-| 100-119 | 22 | 0.259 | 0.17 | 0.214 | 0.14 | 0.29 | 0.17/0.19 |  |
+| 80-99 | 22 | 0.329 | 0.23 | 0.279 | 0.20 | 0.35 | 0.23/0.24 |  |
+| 60-79 | 22 | 0.196 | 0.3 | 0.248 | 0.17 | 0.32 | 0.28/0.3 |  |
+| 140-159 | 22 | 0.044 | 0.04 | 0.042 | - | 0.12 | 0.04/0.05 |  |
+| 120-139 | 22 | 0.126 | 0.08 | 0.103 | 0.03 | 0.18 | 0.08/0.09 |  |
+| 100-119 | 22 | 0.258 | 0.17 | 0.214 | 0.14 | 0.29 | 0.18/0.2 |  |
