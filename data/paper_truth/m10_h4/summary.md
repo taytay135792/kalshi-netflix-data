@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-28 12:12 UTC. Paper only: nothing is traded._
+_Updated 2026-12-28 12:22 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | -6 | 0.1283 |
-| KXTRUTHSOCIAL-27JAN02-B69 | +10 | 0.3549 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2604 |
-| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.1691 |
+| KXTRUTHSOCIAL-27JAN02-B109 | -6 | 0.1269 |
+| KXTRUTHSOCIAL-27JAN02-B69 | +10 | 0.3566 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2591 |
+| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.1709 |
 
-Open weeks marked to fair: $-2.37
+Open weeks marked to fair: $-2.31
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $-2.37
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 21 | 0.168 | 0.17 | 0.169 | - | 0.24 | 0.17/0.18 |  |
-| 160+ | 21 | 0.001 | 0.1 | 0.050 | - | 0.13 | 0.09/0.1 |  |
-| 80-99 | 21 | 0.291 | 0.23 | 0.260 | 0.19 | 0.34 | 0.22/0.24 |  |
-| 60-79 | 21 | 0.420 | 0.29 | 0.355 | 0.28 | 0.43 | 0.29/0.31 |  |
-| 140-159 | 21 | 0.003 | 0.05 | 0.027 | - | - | 0.04/0.05 | fair outside 3-97% |
-| 120-139 | 21 | 0.021 | 0.08 | 0.050 | - | 0.13 | 0.07/0.08 |  |
-| 100-119 | 21 | 0.097 | 0.16 | 0.128 | 0.05 | 0.20 | 0.15/0.16 |  |
+| <60 | 21 | 0.172 | 0.17 | 0.171 | - | 0.25 | 0.11/0.14 |  |
+| 160+ | 21 | 0.000 | 0.09 | 0.045 | - | 0.12 | 0.07/0.09 |  |
+| 80-99 | 21 | 0.288 | 0.23 | 0.259 | 0.18 | 0.33 | 0.22/0.24 |  |
+| 60-79 | 21 | 0.423 | 0.29 | 0.357 | 0.28 | 0.43 | 0.29/0.3 |  |
+| 140-159 | 21 | 0.003 | 0.05 | 0.026 | - | - | 0.04/0.05 | fair outside 3-97% |
+| 120-139 | 21 | 0.019 | 0.08 | 0.050 | - | 0.12 | 0.07/0.08 |  |
+| 100-119 | 21 | 0.094 | 0.16 | 0.127 | 0.05 | 0.20 | 0.15/0.16 |  |
