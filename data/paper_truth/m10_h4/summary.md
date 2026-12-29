@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-29 05:14 UTC. Paper only: nothing is traded._
+_Updated 2026-12-29 05:24 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,17 +18,17 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | -6 | 0.1381 |
-| KXTRUTHSOCIAL-27JAN02-B69 | +25 | 0.3641 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2803 |
-| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.1279 |
+| KXTRUTHSOCIAL-27JAN02-B109 | -6 | 0.1477 |
+| KXTRUTHSOCIAL-27JAN02-B69 | +25 | 0.3646 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2801 |
+| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.1283 |
 
-Open weeks marked to fair: $-2.34
+Open weeks marked to fair: $-2.37
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
-- Count check vs Kalshi daily settlements: ok (2026-12-25: feed 10, Kalshi 10; 2026-12-26: feed 1, Kalshi 1; 2026-12-27: feed 7, Kalshi 7)
+- Feed: last good poll 0.1 min ago (ok)
+- Count check vs Kalshi daily settlements: ok (2026-12-26: feed 1, Kalshi 1; 2026-12-27: feed 7, Kalshi 7; 2026-12-28: feed 19, Kalshi 19)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 160 posts: median 1.8 min, 90th pct 2.9 min, max 11.5 min
 - Feed delay (10-minute poller): 160 posts: median 6.0 min, 90th pct 10.4 min, max 18.3 min
@@ -38,10 +38,10 @@ Open weeks marked to fair: $-2.34
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 26 | 0.146 | 0.11 | 0.128 | - | 0.20 | 0.11/0.14 |  |
+| <60 | 26 | 0.147 | 0.11 | 0.128 | - | 0.20 | 0.11/0.12 |  |
 | 160+ | 26 | 0.002 | 0.05 | 0.026 | - | - | 0.05/0.06 | fair outside 3-97% |
-| 80-99 | 26 | 0.301 | 0.26 | 0.280 | 0.21 | 0.36 | 0.26/0.28 |  |
-| 60-79 | 26 | 0.398 | 0.33 | 0.364 | - | 0.44 | 0.33/0.35 |  |
-| 140-159 | 26 | 0.007 | 0.04 | 0.023 | - | - | 0.04/0.05 | fair outside 3-97% |
-| 120-139 | 26 | 0.031 | 0.07 | 0.051 | - | 0.13 | 0.07/0.08 |  |
-| 100-119 | 26 | 0.116 | 0.16 | 0.138 | 0.06 | 0.21 | 0.16/0.18 |  |
+| 80-99 | 26 | 0.300 | 0.26 | 0.280 | 0.21 | 0.36 | 0.26/0.28 |  |
+| 60-79 | 26 | 0.399 | 0.33 | 0.365 | - | 0.44 | 0.32/0.35 |  |
+| 140-159 | 26 | 0.006 | 0.04 | 0.023 | - | - | 0.04/0.05 | fair outside 3-97% |
+| 120-139 | 26 | 0.030 | 0.07 | 0.050 | - | 0.13 | 0.07/0.08 |  |
+| 100-119 | 26 | 0.115 | 0.18 | 0.148 | 0.07 | 0.22 | 0.16/0.18 |  |
