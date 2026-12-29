@@ -20,10 +20,10 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 |---|---|---|
 | KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.1963 |
 | KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.3014 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +18 | 0.2956 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +18 | 0.2957 |
 | KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0894 |
 
-Open weeks marked to fair: $8.87
+Open weeks marked to fair: $8.88
 
 ## Health
 
