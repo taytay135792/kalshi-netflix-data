@@ -1,18 +1,20 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-29 21:05 UTC. Paper only: nothing is traded._
+_Updated 2026-12-29 21:15 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
 ## Settled weeks
 
-**4 events, 130 contracts, P&L $13.27 (10.2c per contract)**
-Profitable events: 3 of 4
+**6 events, 211 contracts, P&L $37.03 (17.5c per contract)**
+Profitable events: 5 of 6
 
 Backtest expectation: Dec 12 re-test of offers in the first 24h made ~+15c/contract in the test half, ~73% of weeks profitable (small and concentrated; first 48h was ~-2c in the test half).
 
 | event | winner | fills | contracts | P&L |
 |---|---|---|---|---|
+| KXNETFLIXRANKSHOWRUNNERUP-26DEC28 | Emily in Paris: Season 6 | 9 | 31 | $7.40 |
+| KXNETFLIXRANKMOVIERUNNERUP-26DEC28 | The Further Mis-Adventures of Cliff Booth | 19 | 50 | $16.36 |
 | KXNETFLIXRANKSHOWRUNNERUP-26DEC21 | Raising The Cannons: Season 1 | 17 | 57 | $10.35 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC21 | Give Me Some Sugah | 5 | 16 | $4.44 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC14 | Bad Day | 8 | 32 | $13.88 |
@@ -20,12 +22,7 @@ Backtest expectation: Dec 12 re-test of offers in the first 24h made ~+15c/contr
 
 ## Open positions (waiting for Netflix's Tuesday chart)
 
-| event | title | contracts sold | avg price |
-|---|---|---|---|
-| KXNETFLIXRANKMOVIERUNNERUP-26DEC28 | Dr. Seuss' The Grinch | 25 | 0.39 |
-| KXNETFLIXRANKMOVIERUNNERUP-26DEC28 | Give Me Some Sugah | 25 | 0.28 |
-| KXNETFLIXRANKSHOWRUNNERUP-26DEC28 | Raising The Cannons: Season 1 | 25 | 0.25 |
-| KXNETFLIXRANKSHOWRUNNERUP-26DEC28 | The Murder of JonBenét Ramsey: Limited Series | 6 | 0.22 |
+None.
 
 ## Kalshi reward programs active now on Netflix markets
 
