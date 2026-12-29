@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-29 13:43 UTC. Paper only: nothing is traded._
+_Updated 2026-12-29 13:53 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.2155 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.2982 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +1 | 0.3132 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0513 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.2145 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.2991 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +1 | 0.3134 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0519 |
 
-Open weeks marked to fair: $5.96
+Open weeks marked to fair: $5.91
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $5.96
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 28 | 0.051 | - | 0.051 | - | - | 0.12/0.13 |  |
+| <60 | 28 | 0.052 | - | 0.052 | - | - | 0.12/0.13 |  |
 | 160+ | 28 | 0.008 | - | 0.008 | - | - | 0.05/0.06 | fair outside 3-97% |
-| 80-99 | 28 | 0.346 | 0.28 | 0.313 | 0.24 | 0.39 | 0.27/0.28 |  |
-| 60-79 | 28 | 0.267 | 0.33 | 0.298 | 0.22 | - | 0.33/0.34 |  |
-| 140-159 | 28 | 0.026 | 0.05 | 0.038 | - | 0.11 | 0.04/0.05 |  |
-| 120-139 | 28 | 0.086 | 0.08 | 0.083 | 0.01 | 0.16 | 0.07/0.08 |  |
-| 100-119 | 28 | 0.215 | - | 0.215 | 0.14 | 0.29 | 0.16/0.17 |  |
+| 80-99 | 28 | 0.347 | 0.28 | 0.313 | 0.24 | 0.39 | 0.27/0.28 |  |
+| 60-79 | 28 | 0.268 | 0.33 | 0.299 | 0.22 | - | 0.33/0.34 |  |
+| 140-159 | 28 | 0.025 | 0.05 | 0.038 | - | 0.11 | 0.04/0.05 |  |
+| 120-139 | 28 | 0.085 | 0.08 | 0.083 | 0.01 | 0.16 | 0.07/0.08 |  |
+| 100-119 | 28 | 0.214 | - | 0.214 | 0.14 | 0.29 | 0.16/0.17 |  |
