@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-30 21:37 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-30 21:47 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -16,13 +16,13 @@ Backtest (Dec 12): train $1,292 vs original $1,055; test $1,222 vs original $991
 | KXNETFLIXRANKSHOWRUNNERUP-26DEC21 | Raising The Cannons: Season 1 | 17 | 50 | $8.37 | $10.35 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC21 | Give Me Some Sugah | 21 | 72 | $-10.94 | $4.44 |
 
-Open fills (unsettled): 28
+Open fills (unsettled): 29
 
 ## Offers posted this run
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.73 | 0.34 | 0.73 | 25.6 |
-| The Twin: Limited Series | 0.27 / 0.30 | 0.25 | 0.31 | 25.6 |
-| Emily in Paris: Season 6 | 0.18 / 0.24 | 0.10 | 0.23 | 25.6 |
-| Raising The Cannons: Season 1 | 0.15 / 0.22 | 0.08 | 0.21 | 25.6 |
+| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.70 / 0.74 | 0.34 | 0.74 | 25.8 |
+| The Twin: Limited Series | 0.26 / 0.44 | 0.25 | 0.37 | 25.8 |
+| Emily in Paris: Season 6 | 0.16 / 0.30 | 0.10 | 0.25 | 25.8 |
+| Raising The Cannons: Season 1 | 0.15 / 0.22 | 0.08 | 0.21 | 25.8 |
