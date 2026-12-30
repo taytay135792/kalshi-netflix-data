@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-30 19:57 UTC. Paper only: nothing is traded._
+_Updated 2026-12-30 20:07 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -35,25 +35,4 @@ None.
 
 ## Offers posted this run
 
-| title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
-|---|---|---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.73 | 0.46 | 0.70 | yes | 0 | 23.9 |
-| Raising The Cannons: Season 1 | 0.24 / 0.27 | 0.17 | 0.27 | no | 4 | 23.9 |
-| Emily in Paris: Season 6 | 0.21 / 0.24 | 0.15 | 0.25 | no | 2039 | 23.9 |
-| Goliath: Season 1 | 0.17 / 0.25 | 0.14 | 0.24 | yes | 0 | 23.9 |
-| Dr. Seuss' The Grinch | 0.05 / 0.06 | 0.04 | 0.14 | no | 2001 | 23.9 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2362 | 23.9 |
-| Ray Gunn | 0.01 / 0.03 | 0.01 | 0.12 | no | 2416 | 23.9 |
-| Give Me Some Sugah | 0.01 / 0.03 | 0.01 | 0.12 | no | 2200 | 23.9 |
-| The Super Mario Galaxy Movie | 0.01 / 0.02 | 0.01 | 0.11 | no | 2441 | 23.9 |
-| The Hunting Wives: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 10996 | 23.9 |
-| Raw: 2026 - December 21, 2026 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11242 | 23.9 |
-| Oz Pearlman: Magic of the Mind | 0.00 / 0.01 | 0.01 | 0.11 | no | 10996 | 23.9 |
-| Goliath: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 10996 | 23.9 |
-| Gabriel Iglesias: Lone Star Fluffy | 0.00 / 0.01 | 0.01 | 0.11 | no | 10996 | 23.9 |
-| Danny Go!: Season 3 | 0.00 / 0.01 | 0.01 | 0.11 | no | 10996 | 23.9 |
-| The Peanuts Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 6639 | 23.9 |
-| The Christmas Chronicles | 0.00 / 0.01 | 0.01 | 0.11 | no | 6639 | 23.9 |
-| One Last Shot | 0.00 / 0.01 | 0.01 | 0.11 | no | 6808 | 23.9 |
-| Bad Day | 0.00 / 0.01 | 0.01 | 0.11 | no | 11083 | 23.9 |
-| A Deadly Affair: The Pamela Smart Story | 0.00 / 0.01 | 0.01 | 0.11 | no | 10983 | 23.9 |
+None - outside the first-24h window.
