@@ -1,6 +1,6 @@
 # Netflix #2 paper market-making - scorecard
 
-_Updated 2026-12-30 14:27 UTC. Paper only: nothing is traded._
+_Updated 2026-12-30 14:37 UTC. Paper only: nothing is traded._
 
 Rules: offer Yes at market mid x 0.65 + 10c on titles listed at open, first 24h of each week only; up to 5 contracts per trade, 25 per title.
 
@@ -37,23 +37,23 @@ None.
 
 | title | market bid/ask | fair | our offer | would be best ask? | contracts offered at or below ours | hours since open |
 |---|---|---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.70 | 0.45 | 0.70 | no | 10 | 18.4 |
-| Emily in Paris: Season 6 | 0.33 / 0.34 | 0.22 | 0.34 | no | 11 | 18.4 |
-| Goliath: Season 1 | 0.21 / 0.25 | 0.15 | 0.25 | no | 0 | 18.4 |
-| Raising The Cannons: Season 1 | 0.08 / 0.13 | 0.07 | 0.17 | no | 169 | 18.4 |
-| Dr. Seuss' The Grinch | 0.06 / 0.09 | 0.05 | 0.15 | no | 61 | 18.4 |
-| The Murder of JonBenét Ramsey: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2457 | 18.4 |
-| The Super Mario Galaxy Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2743 | 18.4 |
-| Ray Gunn | 0.01 / 0.03 | 0.01 | 0.12 | no | 2716 | 18.4 |
-| Give Me Some Sugah | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 18.4 |
-| The Hunting Wives: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.4 |
-| Raw: 2026 - December 21, 2026 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11337 | 18.4 |
-| Oz Pearlman: Magic of the Mind | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.4 |
-| Goliath: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.4 |
-| Gabriel Iglesias: Lone Star Fluffy | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.4 |
-| Danny Go!: Season 3 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.4 |
-| The Peanuts Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 6943 | 18.4 |
-| The Christmas Chronicles | 0.00 / 0.01 | 0.01 | 0.11 | no | 6943 | 18.4 |
-| One Last Shot | 0.00 / 0.01 | 0.01 | 0.11 | no | 7112 | 18.4 |
-| Bad Day | 0.00 / 0.01 | 0.01 | 0.11 | no | 11387 | 18.4 |
-| A Deadly Affair: The Pamela Smart Story | 0.00 / 0.01 | 0.01 | 0.11 | no | 11287 | 18.4 |
+| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.70 | 0.45 | 0.70 | no | 10 | 18.6 |
+| Emily in Paris: Season 6 | 0.33 / 0.34 | 0.22 | 0.34 | no | 11 | 18.6 |
+| Goliath: Season 1 | 0.21 / 0.27 | 0.16 | 0.26 | yes | 0 | 18.6 |
+| Raising The Cannons: Season 1 | 0.07 / 0.15 | 0.07 | 0.18 | no | 113 | 18.6 |
+| Dr. Seuss' The Grinch | 0.08 / 0.10 | 0.06 | 0.16 | no | 2501 | 18.6 |
+| The Murder of JonBenét Ramsey: Limited Series | 0.01 / 0.03 | 0.01 | 0.12 | no | 2457 | 18.6 |
+| The Super Mario Galaxy Movie | 0.01 / 0.03 | 0.01 | 0.12 | no | 2743 | 18.6 |
+| Ray Gunn | 0.01 / 0.03 | 0.01 | 0.12 | no | 2716 | 18.6 |
+| Give Me Some Sugah | 0.01 / 0.03 | 0.01 | 0.12 | no | 2500 | 18.6 |
+| The Hunting Wives: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.6 |
+| Raw: 2026 - December 21, 2026 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11337 | 18.6 |
+| Oz Pearlman: Magic of the Mind | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.6 |
+| Goliath: Season 2 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.6 |
+| Gabriel Iglesias: Lone Star Fluffy | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.6 |
+| Danny Go!: Season 3 | 0.00 / 0.01 | 0.01 | 0.11 | no | 11091 | 18.6 |
+| The Peanuts Movie | 0.00 / 0.01 | 0.01 | 0.11 | no | 6943 | 18.6 |
+| The Christmas Chronicles | 0.00 / 0.01 | 0.01 | 0.11 | no | 6943 | 18.6 |
+| One Last Shot | 0.00 / 0.01 | 0.01 | 0.11 | no | 7112 | 18.6 |
+| Bad Day | 0.00 / 0.01 | 0.01 | 0.11 | no | 11387 | 18.6 |
+| A Deadly Affair: The Pamela Smart Story | 0.00 / 0.01 | 0.01 | 0.11 | no | 11287 | 18.6 |
