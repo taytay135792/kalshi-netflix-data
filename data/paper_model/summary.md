@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-30 22:58 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-30 23:08 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -22,7 +22,7 @@ Open fills (unsettled): 29
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.72 | 0.30 | 0.73 | 27.0 |
-| The Twin: Limited Series | 0.28 / 0.36 | 0.23 | 0.34 | 27.0 |
-| Raising The Cannons: Season 1 | 0.17 / 0.21 | 0.09 | 0.21 | 27.0 |
-| Emily in Paris: Season 6 | 0.15 / 0.20 | 0.10 | 0.20 | 27.0 |
+| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.69 / 0.72 | 0.34 | 0.73 | 27.1 |
+| The Twin: Limited Series | 0.27 / 0.37 | 0.23 | 0.34 | 27.1 |
+| Raising The Cannons: Season 1 | 0.18 / 0.21 | 0.09 | 0.22 | 27.1 |
+| Emily in Paris: Season 6 | 0.17 / 0.22 | 0.10 | 0.22 | 27.1 |
