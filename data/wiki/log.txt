@@ -1,3 +1,3 @@
-00:03:56 kalshi titles: 1189
-00:03:56 mapped 882 of 1189 titles
-00:07:25 pageviews: 734 articles, 553565 rows
+00:06:11 kalshi titles: 1195
+00:06:13 mapped 886 of 1195 titles
+00:09:39 pageviews: 736 articles, 555812 rows
