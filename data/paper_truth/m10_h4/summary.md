@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2026-12-31 06:09 UTC. Paper only: nothing is traded._
+_Updated 2026-12-31 06:19 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,16 +18,16 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | -11 | 0.0744 |
-| KXTRUTHSOCIAL-27JAN02-B69 | +20 | 0.5023 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2042 |
-| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.1958 |
+| KXTRUTHSOCIAL-27JAN02-B109 | -11 | 0.0742 |
+| KXTRUTHSOCIAL-27JAN02-B69 | +20 | 0.5024 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.2039 |
+| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.206 |
 
-Open weeks marked to fair: $3.18
+Open weeks marked to fair: $3.44
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-28: feed 19, Kalshi 19; 2026-12-29: feed 12, Kalshi 12; 2026-12-30: feed 4, Kalshi 4)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 176 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
@@ -38,10 +38,10 @@ Open weeks marked to fair: $3.18
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 42 | 0.222 | 0.17 | 0.196 | - | 0.27 | 0.15/0.19 |  |
+| <60 | 42 | 0.222 | 0.19 | 0.206 | - | 0.28 | 0.15/0.19 |  |
 | 160+ | 42 | 0.000 | - | 0.000 | - | - | 0.02/0.03 | fair outside 3-97% |
 | 80-99 | 42 | 0.198 | 0.21 | 0.204 | 0.13 | 0.28 | 0.2/0.21 |  |
-| 60-79 | 42 | 0.534 | 0.47 | 0.502 | 0.43 | 0.58 | 0.47/0.48 |  |
+| 60-79 | 42 | 0.535 | 0.47 | 0.502 | 0.43 | 0.58 | 0.47/0.48 |  |
 | 140-159 | 42 | 0.001 | - | 0.001 | - | - | 0.01/0.03 | fair outside 3-97% |
 | 120-139 | 42 | 0.006 | 0.03 | 0.018 | - | - | 0.03/0.05 | fair outside 3-97% |
-| 100-119 | 42 | 0.039 | 0.11 | 0.074 | - | 0.15 | 0.1/0.11 |  |
+| 100-119 | 42 | 0.038 | 0.11 | 0.074 | - | 0.15 | 0.1/0.11 |  |
