@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-31 17:30 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-31 17:40 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -16,12 +16,12 @@ Backtest (Dec 12): train $1,292 vs original $1,055; test $1,222 vs original $991
 | KXNETFLIXRANKSHOWRUNNERUP-26DEC21 | Raising The Cannons: Season 1 | 17 | 50 | $8.37 | $10.35 |
 | KXNETFLIXRANKMOVIERUNNERUP-26DEC21 | Give Me Some Sugah | 21 | 72 | $-10.94 | $4.44 |
 
-Open fills (unsettled): 34
+Open fills (unsettled): 39
 
 ## Offers posted this run
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.79 / 0.83 | 0.34 | 0.83 | 45.5 |
-| Goliath: Season 1 | 0.19 / 0.22 | 0.13 | 0.23 | 45.5 |
-| Raising The Cannons: Season 1 | 0.18 / 0.20 | 0.02 | 0.21 | 45.5 |
+| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.79 / 0.83 | 0.32 | 0.83 | 45.7 |
+| Goliath: Season 1 | 0.20 / 0.33 | 0.13 | 0.29 | 45.7 |
+| Raising The Cannons: Season 1 | 0.15 / 0.20 | 0.02 | 0.20 | 45.7 |
