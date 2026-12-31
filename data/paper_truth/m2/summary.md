@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2026-12-31 20:29 UTC. Paper only: nothing is traded._
+_Updated 2026-12-31 20:39 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.078 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.5205 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.2433 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0967 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0775 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.5228 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.2423 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0972 |
 
-Open weeks marked to fair: $-1.73
+Open weeks marked to fair: $-1.83
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $-1.73
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 47 | 0.073 | 0.12 | 0.097 | 0.02 | - | 0.12/0.14 |  |
+| <60 | 47 | 0.074 | 0.12 | 0.097 | 0.02 | - | 0.12/0.15 |  |
 | 160+ | 47 | 0.000 | - | 0.000 | - | - | 0.01/0.03 | fair outside 3-97% |
-| 80-99 | 47 | 0.317 | 0.17 | 0.243 | - | 0.32 | 0.16/0.21 |  |
-| 60-79 | 47 | 0.520 | - | 0.520 | 0.45 | - | 0.53/0.55 |  |
-| 140-159 | 47 | 0.002 | - | 0.002 | - | - | 0.01/0.03 | fair outside 3-97% |
-| 120-139 | 47 | 0.012 | - | 0.012 | - | - | 0.01/0.05 | fair outside 3-97% |
-| 100-119 | 47 | 0.076 | 0.08 | 0.078 | - | 0.15 | 0.07/0.08 |  |
+| 80-99 | 47 | 0.315 | 0.17 | 0.242 | - | 0.32 | 0.16/0.2 |  |
+| 60-79 | 47 | 0.523 | - | 0.523 | 0.45 | - | 0.54/0.55 |  |
+| 140-159 | 47 | 0.001 | - | 0.001 | - | - | 0.01/0.03 | fair outside 3-97% |
+| 120-139 | 47 | 0.012 | - | 0.012 | - | - | 0.01/0.04 | fair outside 3-97% |
+| 100-119 | 47 | 0.075 | 0.08 | 0.077 | - | 0.15 | 0.07/0.08 |  |
