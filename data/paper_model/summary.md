@@ -1,6 +1,6 @@
 # Netflix #2 paper strategy B (model-checked offers) - scorecard
 
-_Updated 2026-12-31 11:29 UTC. Paper only. Compare with data/summary.md (original rule)._
+_Updated 2026-12-31 11:39 UTC. Paper only. Compare with data/summary.md (original rule)._
 
 Rule: first 48h; offer Yes at mid+2c only where the model's fair is 5c+ below the offer; 5/fill, 25/title; never bid.
 
@@ -22,7 +22,7 @@ Open fills (unsettled): 32
 
 | title | market bid/ask | model fair | our offer | hours since open |
 |---|---|---|---|---|
-| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.76 / 0.79 | 0.34 | 0.80 | 39.5 |
-| Raising The Cannons: Season 1 | 0.17 / 0.24 | 0.04 | 0.23 | 39.5 |
-| Goliath: Season 1 | 0.19 / 0.22 | 0.10 | 0.23 | 39.5 |
-| Give Me Some Sugah | 0.01 / 0.25 | 0.02 | 0.15 | 39.5 |
+| THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH | 0.75 / 0.76 | 0.34 | 0.78 | 39.6 |
+| Goliath: Season 1 | 0.19 / 0.22 | 0.10 | 0.23 | 39.6 |
+| Raising The Cannons: Season 1 | 0.18 / 0.21 | 0.04 | 0.22 | 39.6 |
+| Give Me Some Sugah | 0.01 / 0.10 | 0.02 | 0.08 | 39.6 |
