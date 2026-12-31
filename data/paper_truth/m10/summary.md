@@ -27,7 +27,7 @@ Open weeks marked to fair: $2.25
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-28: feed 19, Kalshi 19; 2026-12-29: feed 12, Kalshi 12; 2026-12-30: feed 4, Kalshi 4)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 176 posts: median 1.9 min, 90th pct 2.9 min, max 11.5 min
