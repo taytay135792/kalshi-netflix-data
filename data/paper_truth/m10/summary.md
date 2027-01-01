@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2027-01-01 14:02 UTC. Paper only: nothing is traded._
+_Updated 2027-01-01 14:12 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0343 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -17 | 0.5958 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.1812 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.1679 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0569 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -17 | 0.5963 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.1806 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.1685 |
 
-Open weeks marked to fair: $-3.01
+Open weeks marked to fair: $-2.92
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $-3.01
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 50 | 0.176 | 0.16 | 0.168 | 0.09 | - | 0.18/0.23 |  |
+| <60 | 50 | 0.177 | 0.16 | 0.169 | 0.09 | - | 0.18/0.25 |  |
 | 160+ | 50 | 0.000 | - | 0.000 | - | - | /0.02 | fair outside 3-97% |
-| 80-99 | 50 | 0.193 | 0.17 | 0.181 | - | 0.26 | 0.13/0.17 |  |
-| 60-79 | 50 | 0.592 | 0.6 | 0.596 | 0.52 | 0.67 | 0.54/0.6 |  |
-| 140-159 | 50 | 0.001 | - | 0.001 | - | - | /0.02 | fair outside 3-97% |
-| 120-139 | 50 | 0.005 | - | 0.005 | - | - | 0.01/0.02 | fair outside 3-97% |
-| 100-119 | 50 | 0.034 | - | 0.034 | - | 0.11 | 0.05/0.08 |  |
+| 80-99 | 50 | 0.191 | 0.17 | 0.181 | - | 0.26 | 0.14/0.17 |  |
+| 60-79 | 50 | 0.593 | 0.6 | 0.596 | 0.52 | 0.67 | 0.53/0.6 |  |
+| 140-159 | 50 | 0.001 | 0.02 | 0.010 | - | - | /0.02 | fair outside 3-97% |
+| 120-139 | 50 | 0.005 | 0.02 | 0.012 | - | - | 0.01/0.02 | fair outside 3-97% |
+| 100-119 | 50 | 0.034 | 0.08 | 0.057 | - | 0.13 | 0.05/0.08 |  |
