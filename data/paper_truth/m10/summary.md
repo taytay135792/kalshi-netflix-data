@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2027-01-01 01:20 UTC. Paper only: nothing is traded._
+_Updated 2027-01-01 01:21 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -20,14 +20,14 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 |---|---|---|
 | KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0641 |
 | KXTRUTHSOCIAL-27JAN02-B69 | -25 | 0.5789 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.2321 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.232 |
 | KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.0954 |
 
 Open weeks marked to fair: $-0.12
 
 ## Health
 
-- Feed: last good poll 0.0 min ago (ok)
+- Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-28: feed 19, Kalshi 19; 2026-12-29: feed 12, Kalshi 12; 2026-12-30: feed 4, Kalshi 4)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 183 posts: median 1.9 min, 90th pct 3.1 min, max 15.1 min
