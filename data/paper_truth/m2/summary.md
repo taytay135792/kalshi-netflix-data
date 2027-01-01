@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 2-minute version
 
-_Updated 2027-01-01 18:40 UTC. Paper only: nothing is traded._
+_Updated 2027-01-01 18:50 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,30 +18,30 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0453 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -17 | 0.5974 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.151 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.1806 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0464 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -17 | 0.6065 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.1689 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -25 | 0.1441 |
 
-Open weeks marked to fair: $-7.46
+Open weeks marked to fair: $-6.24
 
 ## Health
 
 - Feed: last good poll 0.1 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-29: feed 12, Kalshi 12; 2026-12-30: feed 4, Kalshi 4; 2026-12-31: feed 8, Kalshi 8)
-- Posts in the last 30 min: 0
-- Feed delay (2-minute poller): 185 posts: median 1.9 min, 90th pct 3.1 min, max 15.1 min
+- Posts in the last 30 min: 1
+- Feed delay (2-minute poller): 186 posts: median 1.9 min, 90th pct 3.2 min, max 15.1 min
 - Feed delay (10-minute poller): 185 posts: median 6.1 min, 90th pct 10.5 min, max 22.1 min
-- Posts known to the model: 12167 (latest 2027-01-01 09:26:05.848000-05:00)
+- Posts known to the model: 12168 (latest 2027-01-01 13:32:40.791000-05:00)
 
 ## Quotes this refresh
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 51 | 0.181 | - | 0.181 | 0.11 | - | 0.19/0.26 |  |
-| 160+ | 51 | 0.000 | - | 0.000 | - | - | /0.02 | fair outside 3-97% |
-| 80-99 | 51 | 0.162 | 0.14 | 0.151 | - | 0.23 | 0.14/0.16 |  |
-| 60-79 | 51 | 0.635 | 0.56 | 0.597 | 0.52 | 0.67 | 0.57/0.63 |  |
-| 140-159 | 51 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 120-139 | 51 | 0.002 | 0.01 | 0.006 | - | - | /0.02 | fair outside 3-97% |
-| 100-119 | 51 | 0.021 | 0.07 | 0.045 | - | 0.12 | 0.04/0.07 |  |
+| <60 | 52 | 0.144 | - | 0.144 | - | - | 0.19/0.26 | 1 new post(s) in the last 30 min |
+| 160+ | 52 | 0.000 | - | 0.000 | - | - | /0.02 | 1 new post(s) in the last 30 min |
+| 80-99 | 52 | 0.178 | 0.16 | 0.169 | - | - | 0.14/0.16 | 1 new post(s) in the last 30 min |
+| 60-79 | 52 | 0.653 | 0.56 | 0.607 | - | - | 0.55/0.61 | 1 new post(s) in the last 30 min |
+| 140-159 | 52 | 0.000 | - | 0.000 | - | - | /0.01 | 1 new post(s) in the last 30 min |
+| 120-139 | 52 | 0.002 | 0.01 | 0.006 | - | - | /0.02 | 1 new post(s) in the last 30 min |
+| 100-119 | 52 | 0.023 | 0.07 | 0.046 | - | - | 0.04/0.07 | 1 new post(s) in the last 30 min |
