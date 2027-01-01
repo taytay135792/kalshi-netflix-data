@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2027-01-01 18:02 UTC. Paper only: nothing is traded._
+_Updated 2027-01-01 18:12 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,12 +18,12 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | -11 | 0.0273 |
-| KXTRUTHSOCIAL-27JAN02-B69 | +25 | 0.6121 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.1092 |
-| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.2825 |
+| KXTRUTHSOCIAL-27JAN02-B109 | -11 | 0.0371 |
+| KXTRUTHSOCIAL-27JAN02-B69 | +25 | 0.6113 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +7 | 0.1078 |
+| KXTRUTHSOCIAL-27JAN02-T60 | +25 | 0.2875 |
 
-Open weeks marked to fair: $7.83
+Open weeks marked to fair: $7.82
 
 ## Health
 
@@ -38,10 +38,10 @@ Open weeks marked to fair: $7.83
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 51 | 0.282 | - | 0.282 | - | 0.36 | 0.19/0.26 |  |
-| 160+ | 51 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 80-99 | 51 | 0.078 | 0.14 | 0.109 | 0.03 | 0.18 | 0.1/0.14 |  |
-| 60-79 | 51 | 0.634 | 0.59 | 0.612 | - | 0.69 | 0.55/0.59 |  |
+| <60 | 51 | 0.287 | - | 0.287 | - | 0.36 | 0.19/0.26 |  |
+| 160+ | 51 | 0.000 | - | 0.000 | - | - | /0.02 | fair outside 3-97% |
+| 80-99 | 51 | 0.075 | 0.14 | 0.108 | 0.03 | 0.18 | 0.11/0.17 |  |
+| 60-79 | 51 | 0.633 | 0.59 | 0.611 | - | 0.69 | 0.55/0.59 |  |
 | 140-159 | 51 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 120-139 | 51 | 0.000 | 0.01 | 0.005 | - | - | /0.02 | fair outside 3-97% |
-| 100-119 | 51 | 0.005 | 0.05 | 0.027 | - | - | 0.04/0.07 | fair outside 3-97% |
+| 100-119 | 51 | 0.004 | 0.07 | 0.037 | - | 0.11 | 0.04/0.07 |  |
