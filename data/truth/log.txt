@@ -1,1 +1,1 @@
-2027-01-01T14:32:05Z cnn archive=38581 kept=11640 new=1
+2027-01-01T14:42:05Z cnn archive=38581 kept=11640 new=0
