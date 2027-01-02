@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version
 
-_Updated 2027-01-02 12:53 UTC. Paper only: nothing is traded._
+_Updated 2027-01-02 13:03 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -18,16 +18,16 @@ Backtest expectation (43 weeks, 10-minute version): +4.9c per contract, about $9
 
 | range | position | fair now |
 |---|---|---|
-| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0127 |
-| KXTRUTHSOCIAL-27JAN02-B69 | -10 | 0.5864 |
-| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.087 |
-| KXTRUTHSOCIAL-27JAN02-T60 | -24 | 0.2108 |
+| KXTRUTHSOCIAL-27JAN02-B109 | +6 | 0.0122 |
+| KXTRUTHSOCIAL-27JAN02-B69 | -10 | 0.6581 |
+| KXTRUTHSOCIAL-27JAN02-B89 | +25 | 0.0851 |
+| KXTRUTHSOCIAL-27JAN02-T60 | -24 | 0.2123 |
 
-Open weeks marked to fair: $-6.67
+Open weeks marked to fair: $-7.48
 
 ## Health
 
-- Feed: last good poll 0.1 min ago (ok)
+- Feed: last good poll 0.0 min ago (ok)
 - Count check vs Kalshi daily settlements: ok (2026-12-30: feed 4, Kalshi 4; 2026-12-31: feed 8, Kalshi 8; 2027-01-01: feed 5, Kalshi 5)
 - Posts in the last 30 min: 0
 - Feed delay (2-minute poller): 190 posts: median 1.9 min, 90th pct 3.4 min, max 18.6 min
@@ -38,10 +38,10 @@ Open weeks marked to fair: $-6.67
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 56 | 0.312 | 0.11 | 0.211 | 0.14 | - | 0.12/0.22 |  |
+| <60 | 56 | 0.315 | 0.11 | 0.212 | 0.14 | - | 0.12/0.23 |  |
 | 160+ | 56 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
-| 80-99 | 56 | 0.087 | - | 0.087 | - | 0.16 | 0.09/0.14 |  |
-| 60-79 | 56 | 0.586 | - | 0.586 | 0.51 | - | 0.63/0.73 |  |
+| 80-99 | 56 | 0.085 | - | 0.085 | - | 0.16 | 0.09/0.14 |  |
+| 60-79 | 56 | 0.586 | 0.73 | 0.658 | 0.58 | - | 0.64/0.74 |  |
 | 140-159 | 56 | 0.000 | - | 0.000 | - | - | /0.01 | fair outside 3-97% |
 | 120-139 | 56 | 0.002 | - | 0.002 | - | - | /0.02 | fair outside 3-97% |
-| 100-119 | 56 | 0.013 | - | 0.013 | - | - | /0.05 | fair outside 3-97% |
+| 100-119 | 56 | 0.012 | - | 0.012 | - | - | /0.05 | fair outside 3-97% |
