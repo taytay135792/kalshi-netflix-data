@@ -1,6 +1,6 @@
 # Truth Social weekly paper market-making - 10-minute version, faster-adapting model (half-life 4 days)
 
-_Updated 2027-01-02 08:43 UTC. Paper only: nothing is traded._
+_Updated 2027-01-02 08:53 UTC. Paper only: nothing is traded._
 
 Rules: bid fair-7c / offer fair+7c on every range; fair = half model, half last trade; no quotes for 30 min after a post; reduce-only after 85% of the week; 5 per fill, 25 per range.
 
@@ -37,10 +37,10 @@ Open weeks marked to fair: $7.95
 
 | range | count so far | model | last trade | fair | our bid | our offer | market bid/ask | note |
 |---|---|---|---|---|---|---|---|---|
-| <60 | 56 | 0.362 | 0.16 | 0.261 | - | - | 0.16/0.27 | 1 new post(s) in the last 30 min |
+| <60 | 56 | 0.362 | 0.16 | 0.261 | - | - | 0.16/0.23 | 1 new post(s) in the last 30 min |
 | 160+ | 56 | 0.000 | - | 0.000 | - | - | /0.02 | 1 new post(s) in the last 30 min |
 | 80-99 | 56 | 0.058 | 0.11 | 0.084 | - | - | 0.08/0.11 | 1 new post(s) in the last 30 min |
-| 60-79 | 56 | 0.574 | 0.66 | 0.617 | - | - | 0.62/0.73 | 1 new post(s) in the last 30 min |
+| 60-79 | 56 | 0.574 | 0.66 | 0.617 | - | - | 0.63/0.73 | 1 new post(s) in the last 30 min |
 | 140-159 | 56 | 0.000 | - | 0.000 | - | - | /0.02 | 1 new post(s) in the last 30 min |
 | 120-139 | 56 | 0.001 | - | 0.001 | - | - | /0.02 | 1 new post(s) in the last 30 min |
 | 100-119 | 56 | 0.006 | - | 0.006 | - | - | /0.04 | 1 new post(s) in the last 30 min |
